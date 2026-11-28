@@ -48,7 +48,7 @@ Every project sits on its stage and moves right as it grows.
 - **[Cattport](https://github.com/morcatt-labs/cattport)**: Docker services and links in the Synology DSM menu · *beta*
 - **[Cătălin TV](https://morcatt.github.io)**: A personal site you switch on like a TV · *live*
 
-**[Cattport](https://github.com/morcatt-labs/cattport)** · Docker services and links in the Synology DSM menu. Latest release **v1.0.0-beta.3** · GPL-3.0
+**[Cattport](https://github.com/morcatt-labs/cattport)** · Docker services and links in the Synology DSM menu. Latest release **v1.0.0-beta.6** · GPL-3.0
 
 ## Toolbox
 
