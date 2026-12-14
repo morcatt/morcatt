@@ -288,7 +288,7 @@ def readme():
         for s in DATA["stories"])
     principles = "\n".join(f"- **{x['title']}** {x['text']}" for x in DATA["principles"])
     toolbox = "\n".join(f"| {a['area']} | {' · '.join([f'**{n}**' for n in a['daily']] + a['used'])} |" for a in DATA["toolbox"])
-    shown = [x for x in DATA["projects"] if not x.get("private")]
+    shown = [x for x in DATA["projects"] if not x.get("private") and not x.get("featured")]
     project_list = "\n".join(f"- **[{x['name']}]({x['url']})**: {x['line']} · *{x['stage']}*" for x in shown)
     fact_line = (" · ".join(facts)[:1].upper() + " · ".join(facts)[1:]) if facts else ""
     return f"""<p align="center">{picture("header", f"{p['name']}: {p['headline']}")}</p>

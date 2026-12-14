@@ -16,7 +16,7 @@ person:
   plain: >-
     Companies are full of work people repeat by hand: reading documents, answering the same questions,
     moving data between systems. I build the systems that take that work over, and my own products on the side.
-  now: Taking Cattport from public beta into the SynoCommunity package catalog.
+  now: Bringing Cattdeck, a Synology app for iPhone and Android, to the stores.
   # The header types these one after another, one per area of work.
   terminal:
     - { cmd: "cat invoice.pdf | rules | xml", note: finance }
@@ -34,7 +34,7 @@ person:
 areas:
   - { icon: "⚙️", title: Automation & data, text: "500+ extraction templates that turn documents in many languages into structured data, validated against international standards." }
   - { icon: "🤖", title: AI integrations, text: "An AI chatbot for a national telecom operator, from website integration and dialogue flows to identifying customers." }
-  - { icon: "🚀", title: Products & apps, text: "Cattport, an open-source package in public beta, plus websites and web services. Mobile apps are next." }
+  - { icon: "🚀", title: Products & apps, text: "Cattport and Perestroika, open-source Synology packages; CattSEO for multilingual WordPress; and Cattdeck, a Synology app for iPhone and Android." }
   - { icon: "🛠️", title: Infrastructure, text: "Self-hosted services on my own server: Docker, single sign-on, secure remote access and backups." }
 
 # Selected work: problem, what I did, result.
@@ -53,18 +53,33 @@ stories:
     when: 2026
     problem: Synology users run many Docker services and keep their ports and links in bookmarks or in their heads.
     did: I designed and built Cattport, which puts those services right into the DSM main menu, with packaging, translations and documentation.
-    result: Public beta, open source under GPLv3, and submitted to the SynoCommunity package catalog.
+    result: Version 1.0.0 released in December 2026, open source under GPLv3, and installable from the Morcatt Labs package source in Package Center.
 
 # Stages move left to right: idea → prototype → beta → live.
 # private: true shows the card with its details blacked out.
 projects:
   - name: Cattport
-    stage: beta
+    stage: live
     category: product
     line: Docker services and links in the Synology DSM menu
     url: https://github.com/morcatt-labs/cattport
     repo: morcatt-labs/cattport
     featured: true
+  - name: Perestroika
+    stage: live
+    category: product
+    line: A docker-compose.yml for every container in Synology Container Manager
+    url: https://github.com/morcatt-labs/perestroika
+  - name: CattSEO
+    stage: live
+    category: product
+    line: Multilingual SEO for WordPress, translated on the server
+    url: https://morcatt-labs.github.io/cattseo/
+  - name: Cattdeck
+    stage: beta
+    category: product
+    line: Your Synology NAS from your phone, with no account and no tracking
+    url: https://morcatt-labs.github.io/
   - name: Cătălin TV
     stage: live
     category: experiment

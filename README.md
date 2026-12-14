@@ -4,11 +4,11 @@
 
 Companies are full of work people repeat by hand: reading documents, answering the same questions, moving data between systems. I build the systems that take that work over, and my own products on the side.
 
-> **Now:** Taking Cattport from public beta into the SynoCommunity package catalog.
+> **Now:** Bringing Cattdeck, a Synology app for iPhone and Android, to the stores.
 
 ## What I build
 
-<table><tr><td width="50%" valign="top"><h3>⚙️ Automation &amp; data</h3>500+ extraction templates that turn documents in many languages into structured data, validated against international standards.</td><td width="50%" valign="top"><h3>🤖 AI integrations</h3>An AI chatbot for a national telecom operator, from website integration and dialogue flows to identifying customers.</td></tr><tr><td width="50%" valign="top"><h3>🚀 Products &amp; apps</h3>Cattport, an open-source package in public beta, plus websites and web services. Mobile apps are next.</td><td width="50%" valign="top"><h3>🛠️ Infrastructure</h3>Self-hosted services on my own server: Docker, single sign-on, secure remote access and backups.</td></tr></table>
+<table><tr><td width="50%" valign="top"><h3>⚙️ Automation &amp; data</h3>500+ extraction templates that turn documents in many languages into structured data, validated against international standards.</td><td width="50%" valign="top"><h3>🤖 AI integrations</h3>An AI chatbot for a national telecom operator, from website integration and dialogue flows to identifying customers.</td></tr><tr><td width="50%" valign="top"><h3>🚀 Products &amp; apps</h3>Cattport and Perestroika, open-source Synology packages; CattSEO for multilingual WordPress; and Cattdeck, a Synology app for iPhone and Android.</td><td width="50%" valign="top"><h3>🛠️ Infrastructure</h3>Self-hosted services on my own server: Docker, single sign-on, secure remote access and backups.</td></tr></table>
 
 ## Selected work
 
@@ -35,7 +35,7 @@ Companies are full of work people repeat by hand: reading documents, answering t
 
 - **Problem:** Synology users run many Docker services and keep their ports and links in bookmarks or in their heads.
 - **What I did:** I designed and built Cattport, which puts those services right into the DSM main menu, with packaging, translations and documentation.
-- **Result:** Public beta, open source under GPLv3, and submitted to the SynoCommunity package catalog.
+- **Result:** Version 1.0.0 released in December 2026, open source under GPLv3, and installable from the Morcatt Labs package source in Package Center.
 
 </details>
 
@@ -45,7 +45,9 @@ Every project sits on its stage and moves right as it grows.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg"><img src="assets/pipeline-light.svg" alt="Projects by stage" width="100%"></picture>
 
-- **[Cattport](https://github.com/morcatt-labs/cattport)**: Docker services and links in the Synology DSM menu · *beta*
+- **[Perestroika](https://github.com/morcatt-labs/perestroika)**: A docker-compose.yml for every container in Synology Container Manager · *live*
+- **[CattSEO](https://morcatt-labs.github.io/cattseo/)**: Multilingual SEO for WordPress, translated on the server · *live*
+- **[Cattdeck](https://morcatt-labs.github.io/)**: Your Synology NAS from your phone, with no account and no tracking · *beta*
 - **[Cătălin TV](https://morcatt.github.io)**: A personal site you switch on like a TV · *live*
 
 **[Cattport](https://github.com/morcatt-labs/cattport)** · Docker services and links in the Synology DSM menu. Latest release **v1.0.0** · GPL-3.0
