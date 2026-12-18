@@ -303,6 +303,8 @@ def readme():
         for x in DATA.get("education", []))
     courses = "\n".join(f"- **{x['name']}**" + (f" · {x['by']}" if x.get("by") else "") + (f" · *{x['when']}*" if x.get("when") else "")
                         for x in DATA.get("courses") or [])
+    names = {"en": "English", "ro": "Română", "ru": "Русский"}
+    cv_links = ('<p align="center">📄 <b>CV (PDF):</b> ' + " · ".join(f'<a href="assets/cv-{k}.pdf">{v}</a>' for k, v in names.items() if k in (DATA.get("cv") or {})) + "</p>\n") if DATA.get("cv") else ""
     open_to = f"\n\n**Open to:** {p['open_to']}" if p.get("open_to") else ""
     cv = ""
     if experience:
@@ -314,7 +316,7 @@ def readme():
     return f"""<p align="center">{picture("header", f"{p['name']}: {p['headline']}")}</p>
 
 <p align="center">{links}</p>
-
+{cv_links}
 {p['plain']}{open_to}
 
 > **Now:** {p['now']}
@@ -392,6 +394,130 @@ def tv():
     return {"channels": channels, "tapes": data.get("tapes", [])}
 
 
+# ---------- the CV as a PDF, one per language, printed by headless Chrome ----------
+CV_CSS = """
+@page { size: A4; margin: 15mm 16mm 14mm; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 9.6pt/1.45 Inter, "Helvetica Neue", Arial, sans-serif; color: #0E1424; }
+header { border-bottom: 2px solid #2F55F5; padding-bottom: 9pt; margin-bottom: 4pt; }
+h1 { margin: 0; font-size: 22pt; font-weight: 800; letter-spacing: -.4pt; }
+.title { margin: 2pt 0 5pt; font-size: 11.5pt; font-weight: 600; color: #2F55F5; }
+.contact { color: #4A5468; font-size: 9pt; }
+.contact a { color: inherit; text-decoration: none; }
+h2 { margin: 12pt 0 5pt; font-size: 10.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .8pt; color: #2F55F5; }
+p { margin: 0 0 4pt; }
+.open { color: #4A5468; }
+.open b { color: #0E1424; }
+.areas { display: grid; grid-template-columns: 1fr 1fr; gap: 5pt 16pt; }
+.areas b { display: block; }
+.job { margin-bottom: 8pt; break-inside: avoid; }
+.row { display: flex; justify-content: space-between; gap: 12pt; }
+.row .when { flex: none; color: #4A5468; }
+.where { color: #4A5468; }
+ul { margin: 2pt 0 0; padding-left: 13pt; }
+li { margin-bottom: 1.5pt; }
+.muted { color: #4A5468; }
+table { border-collapse: collapse; width: 100%; }
+td { padding: 2pt 0; vertical-align: top; }
+td:first-child { width: 34%; font-weight: 600; padding-right: 10pt; }
+footer { margin-top: 12pt; font-size: 8pt; color: #7A8396; }
+"""
+
+
+def cv_html(lang):
+    cv, p = DATA["cv"], DATA["person"]
+    t = cv[lang]
+    en = lang == "en"
+    name = t.get("name", cv["name"])
+    labels, stages = t["labels"], t["stages"]
+    summary = p["plain"] if en else t["summary"]
+    open_to = p.get("open_to", "") if en else t["open_to"]
+    areas = DATA["areas"] if en else t["areas"]
+    experience = DATA.get("experience", []) if en else t["experience"]
+    education = DATA.get("education", []) if en else t["education"]
+    courses = DATA.get("courses") or []
+    email = next((l["url"][7:] for l in p["links"] if l["url"].startswith("mailto:")), "")
+    site = next((l["url"] for l in p["links"] if l["label"] == "Website"), "")
+    linkedin = next((l["url"] for l in p["links"] if "linkedin" in l["url"]), "")
+    short = lambda u: u.split("://", 1)[-1].removeprefix("www.").rstrip("/")
+    contact = " · ".join(escape(x) for x in [t["place"]] if x)
+    for url in [f"mailto:{email}" if email else "", site, linkedin, "https://" + cv["site"]]:
+        if url:
+            contact += f' · <a href="{escape(url)}">{escape(url[7:] if url.startswith("mailto:") else short(url))}</a>'
+    jobs = "".join(
+        f'<div class="job"><div class="row"><div><b>{escape(x["role"])}</b>'
+        + (f' <span class="muted">({escape(x["note"])})</span>' if x.get("note") else "")
+        + "".join(f' <span class="where">· {escape(v)}</span>' for v in [x.get("org", ""), x.get("place", "")] if v)
+        + f'</div><div class="when">{escape(x["when"])}</div></div>'
+        + "<ul>" + "".join(f"<li>{escape(pt)}</li>" for pt in x.get("points", [])) + "</ul></div>"
+        for x in experience)
+    schools = "".join(
+        f'<div class="job"><div class="row"><div><b>{escape(x["degree"])}</b> <span class="where">· {escape(x["school"])}</span></div>'
+        f'<div class="when">{escape(x["when"])}</div></div>' + (f'<div class="muted">{escape(x["note"])}</div>' if x.get("note") else "") + "</div>"
+        for x in education)
+    course_list = "".join(
+        f"<li><b>{escape(x['name'])}</b>" + (f" · {escape(x['by'])}" if x.get("by") else "") + (f" · {escape(str(x['when']))}" if x.get("when") else "") + "</li>"
+        for x in courses)
+    shown = [x for x in DATA["projects"] if not x.get("private")]
+    projects = "".join(
+        f'<tr><td>{escape(x["name"])} <span class="muted">· {escape(stages.get(x["stage"], x["stage"]))}</span></td>'
+        f'<td>{escape(x["line"] if en else t["projects"].get(x["name"], x["line"]))}</td></tr>'
+        for x in shown)
+    tools = "".join(
+        f'<tr><td>{escape(a["area"] if en else t["tools"].get(a["area"], a["area"]))}</td>'
+        f'<td>{" · ".join([f"<b>{escape(n)}</b>" for n in a["daily"]] + [escape(n) for n in a["used"]])}</td></tr>'
+        for a in DATA["toolbox"])
+    import datetime
+    month = datetime.date.today().strftime("%Y-%m")
+    return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><title>{escape(name)} · CV</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=block">
+<style>{CV_CSS}</style></head><body>
+<header><h1>{escape(name)}</h1><div class="title">{escape(t["title"])}</div><div class="contact">{contact}</div></header>
+<h2>{escape(labels["summary"])}</h2><p>{escape(summary)}</p>
+{f'<p class="open"><b>{escape(labels["open_to"])}:</b> {escape(open_to)}</p>' if open_to else ""}
+<h2>{escape(labels["areas"])}</h2><div class="areas">{"".join(f'<div><b>{escape(a["title"])}</b>{escape(a["text"])}</div>' for a in areas)}</div>
+<h2>{escape(labels["experience"])}</h2>{jobs}
+<h2>{escape(labels["education"])}</h2>{schools}
+{f'<h2>{escape(labels["courses"])}</h2><ul>{course_list}</ul>' if course_list else ""}
+<h2>{escape(labels["projects"])}</h2><table>{projects}</table>
+<h2>{escape(labels["tools"])}</h2><table>{tools}</table>
+<h2>{escape(labels["languages"])}</h2><p>{escape(t["languages"])}</p>
+<footer>{escape(t["updated"])} {month} · {escape(cv["site"])}</footer>
+</body></html>"""
+
+
+def chrome():
+    import shutil
+    for name in [os.environ.get("CHROME", ""), "google-chrome", "google-chrome-stable", "chromium", "chromium-browser",
+                 "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"]:
+        if name and (shutil.which(name) or os.path.exists(name)):
+            return shutil.which(name) or name
+    return None
+
+
+def cv_pdfs():
+    """Prints assets/cv-<lang>.pdf. Skipped on the daily scheduled run, so the PDFs change only when profile.yml does."""
+    import subprocess
+    import tempfile
+    if not DATA.get("cv") or os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+        return []
+    browser = chrome()
+    if not browser:
+        print("no Chrome found, CV PDFs not rebuilt")
+        return []
+    made = []
+    with tempfile.TemporaryDirectory() as tmp:
+        for lang in [k for k in ("en", "ro", "ru") if k in DATA["cv"]]:
+            page = pathlib.Path(tmp) / f"cv-{lang}.html"
+            page.write_text(cv_html(lang), encoding="utf-8")
+            out = ASSETS / f"cv-{lang}.pdf"
+            subprocess.run([browser, "--headless=new", "--disable-gpu", "--no-pdf-header-footer", "--virtual-time-budget=15000",
+                            f"--user-data-dir={tmp}/profile", f"--print-to-pdf={out}", page.as_uri()],
+                           check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=120)
+            made.append(out.name)
+    return made
+
+
 if __name__ == "__main__":
     ASSETS.mkdir(exist_ok=True)
     for theme, colors in THEMES.items():
@@ -402,4 +528,7 @@ if __name__ == "__main__":
     (ROOT / "README.md").write_text(readme(), encoding="utf-8")
     if DATA.get("tv"):
         (ROOT / "tv.json").write_text(json.dumps(tv(), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    made = cv_pdfs()
+    if made:
+        print("printed", ", ".join(made))
     print("built README.md and", len(list(ASSETS.glob("*-*.svg"))), "images")

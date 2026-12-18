@@ -195,3 +195,137 @@ tv:
     - { label: "Smart dictionary", title: "Smart dictionary", text: "Helps foreign students learn Romanian at the State University of Moldova: meanings, stress marks and pronunciation." }
     - { label: "Cattport", title: "Cattport", text: "Version 1.0.0, live and open source, in every language DSM supports plus Romanian." }
     - { label: "Blank", title: "Blank tape", text: "This one is still being recorded." }
+
+# The CV as a PDF, in English, Romanian and Russian: assets/cv-en.pdf, cv-ro.pdf, cv-ru.pdf.
+# English reuses the profile above; Romanian and Russian carry their own text in the same order.
+cv:
+  name: Cătălin Moroșan
+  site: github.com/morcatt
+  en:
+    title: ETL Developer · SysAdmin · SecOps · Full-stack
+    place: Chișinău, Moldova
+    updated: Updated
+    labels: { summary: Profile, open_to: Open to, areas: What I can do, experience: Experience, education: Education, courses: Courses and certificates, projects: Projects, tools: Tools, languages: Languages }
+    stages: { live: live, beta: beta, prototype: prototype, idea: idea }
+    languages: Romanian (native) · English · Russian · Spanish (basic) · German (business and finance terms)
+  ro:
+    title: ETL Developer · SysAdmin · SecOps · Full-stack
+    place: Chișinău, Moldova
+    updated: Actualizat
+    labels: { summary: Profil, open_to: Caut, areas: Ce pot face, experience: Experiență, education: Educație, courses: Cursuri și certificate, projects: Proiecte, tools: Unelte, languages: Limbi }
+    stages: { live: lansat, beta: beta, prototype: prototip, idea: idee }
+    summary: >-
+      Generalist IT cu peste 6 ani de experiență în producție: date ETL și facturare electronică, aplicații web și mobile full-stack,
+      infrastructură Linux și Docker și securitatea sistemelor pe care le administrez.
+      Cea mai mare parte a muncii mele stă în sistemele angajatorilor și ale clienților, așa că doar o parte se vede pe GitHub.
+    open_to: Inginerie de date / ETL · Administrare de sisteme · SecOps · Dezvoltare full-stack · remote sau la birou
+    areas:
+      - { title: Date și ETL, text: "Peste 2.400 de șabloane de extragere pentru aproximativ 1.300 de companii, validate după EN 16931, ZUGFeRD și XRechnung." }
+      - { title: Administrare de sisteme, text: "Serverul și laboratorul meu de acasă: Docker, reverse proxy, autentificare unică (SSO), WireGuard, NAS, copii de siguranță și Linux." }
+      - { title: SecOps, text: "Liste de securitate actualizate zilnic pentru Cattdeck, servicii self-hosted securizate, secrete ținute în afara codului și acces după principiul privilegiului minim." }
+      - { title: Full-stack, text: "Aplicații web, WordPress și mobile, de la idee la lansare: Python și Flask, JavaScript, React, C# și Java." }
+    experience:
+      - role: ETL Developer
+        note: titlu oficial Template Developer
+        org: Unifiedpost (fosta Crossinx)
+        place: Chișinău
+        when: 2021 – prezent
+        points:
+          - "Peste 2.400 de șabloane individuale de extragere pentru aproximativ 1.300 de companii-client: facturi PDF în germană, limbi slave, chineză și altele, transformate în XML structurat."
+          - "Validare după regulile EN 16931, ZUGFeRD, XRechnung și Peppol, cu Schematron."
+          - "Am mutat șabloanele din ABBYY în PDF Mapper; am scris reguli de lucru și documentație pentru echipă."
+      - role: Fondator
+        org: Morcatt Labs
+        when: 2026 – prezent
+        points:
+          - "Cattport și Perestroika: pachete open source pentru Synology, versiunea 1.0.0, cu sursă proprie de pachete în Package Center."
+          - "CattSEO, SEO multilingv pentru WordPress, și Cattdeck, aplicație Synology pentru iPhone și Android, cu liste de securitate actualizate zilnic."
+      - role: Tehnician și integrarea unui chatbot AI
+        org: Moldtelecom
+        place: Chișinău
+        when: 2020 – 2021
+        points:
+          - "Am pus în funcțiune NEO, chatbotul AI de pe site-ul oficial Moldtelecom: integrarea în site, fluxurile de dialog și identificarea clienților."
+          - "Tehnician callback pentru clienți, cu instruire internă în conectări și cabluri."
+      - role: "Freelance: web, design și aplicații"
+        when: 2017 – prezent
+        points:
+          - "Site-uri WordPress, inclusiv unul în germană, un robot telefonic pentru o clinică de kinetoterapie, un dicționar inteligent care îi ajută pe studenții străini să învețe limba română la Universitatea de Stat din Moldova, logo-uri și materiale de tipar."
+    education:
+      - degree: Licență în Informatică aplicată
+        school: Universitatea de Stat din Tiraspol (UST), apoi Universitatea Pedagogică de Stat „Ion Creangă” (UPSC), după unificare
+        when: 2021 – 2025
+        note: "Teza: MedScopeX, aplicație de consultanță medicală cu machine learning · nota 10"
+      - degree: Administrarea bazelor de date · Asistent pentru baze de date
+        school: CEITI, Chișinău
+        when: 2017 – 2021
+        note: Practica la Moldtelecom, nota 10
+    projects:
+      Cattport: Serviciile Docker și linkurile, direct în meniul Synology DSM
+      Perestroika: Un docker-compose.yml pentru fiecare container din Synology Container Manager
+      CattSEO: SEO multilingv pentru WordPress, tradus pe server
+      Cattdeck: NAS-ul Synology pe telefon, fără cont și fără urmărire
+      Cătălin TV: Un site personal pe care îl pornești ca pe un televizor
+    tools: { "Data & cloud": Date și cloud, "Documents & e-invoicing": Documente și facturare electronică, Code: Cod, "Infrastructure & networks": Infrastructură și rețele, AI: AI, "Design & media": Design și media }
+    languages: Română (maternă) · Engleză · Rusă · Spaniolă (nivel de bază) · Germană (termeni de business și finanțe)
+  ru:
+    name: Кэтэлин Морошан
+    title: ETL-разработчик · Системный администратор · SecOps · Full-stack
+    place: Кишинёв, Молдова
+    updated: Обновлено
+    labels: { summary: Профиль, open_to: Ищу, areas: Чем могу быть полезен, experience: Опыт работы, education: Образование, courses: Курсы и сертификаты, projects: Проекты, tools: Инструменты, languages: Языки }
+    stages: { live: запущен, beta: бета, prototype: прототип, idea: идея }
+    summary: >-
+      IT-специалист широкого профиля, более 6 лет в продакшене: ETL и данные электронных счетов, full-stack веб- и мобильные приложения,
+      инфраструктура на Linux и Docker, безопасность систем, которые я обслуживаю.
+      Большая часть моей работы находится в системах работодателей и клиентов, поэтому на GitHub видна лишь её часть.
+    open_to: Инженерия данных / ETL · Системное администрирование · SecOps · Full-stack разработка · удалённо или в офисе
+    areas:
+      - { title: Данные и ETL, text: "Более 2 400 шаблонов извлечения данных примерно для 1 300 компаний, с проверкой по EN 16931, ZUGFeRD и XRechnung." }
+      - { title: Системное администрирование, text: "Собственный сервер и домашняя лаборатория: Docker, reverse proxy, единый вход (SSO), WireGuard, NAS, резервные копии и Linux." }
+      - { title: SecOps, text: "Ежедневно обновляемые списки безопасности для Cattdeck, защищённые self-hosted сервисы, секреты вне кода и доступ по принципу минимальных привилегий." }
+      - { title: Full-stack, text: "Веб-сайты, WordPress и мобильные приложения от идеи до релиза: Python и Flask, JavaScript, React, C# и Java." }
+    experience:
+      - role: ETL-разработчик
+        note: официальная должность Template Developer
+        org: Unifiedpost (ранее Crossinx)
+        place: Кишинёв
+        when: 2021 – н. в.
+        points:
+          - "Более 2 400 индивидуальных шаблонов извлечения данных примерно для 1 300 компаний-клиентов: PDF-счета на немецком, славянских языках, китайском и других превращаются в структурированный XML."
+          - "Проверка по правилам EN 16931, ZUGFeRD, XRechnung и Peppol с помощью Schematron."
+          - "Перенёс шаблоны из ABBYY в PDF Mapper; написал рабочие правила и документацию для команды."
+      - role: Основатель
+        org: Morcatt Labs
+        when: 2026 – н. в.
+        points:
+          - "Cattport и Perestroika: пакеты с открытым исходным кодом для Synology, версия 1.0.0, с собственным источником пакетов в Package Center."
+          - "CattSEO — мультиязычное SEO для WordPress, и Cattdeck — приложение для Synology на iPhone и Android, с ежедневно обновляемыми списками безопасности."
+      - role: Техник и внедрение AI-чат-бота
+        org: Moldtelecom
+        place: Кишинёв
+        when: 2020 – 2021
+        points:
+          - "Запустил NEO — AI-чат-бот на официальном сайте Moldtelecom: интеграция с сайтом, сценарии диалогов и идентификация клиентов."
+          - "Техник по обратным звонкам клиентам, внутреннее обучение по подключениям и кабельным линиям."
+      - role: "Фриланс: веб, дизайн и приложения"
+        when: 2017 – н. в.
+        points:
+          - "Сайты на WordPress, в том числе на немецком языке, телефонный робот для клиники кинезитерапии, умный словарь, который помогает иностранным студентам изучать румынский язык в Государственном университете Молдовы, логотипы и полиграфия."
+    education:
+      - degree: Бакалавр прикладной информатики
+        school: Тираспольский государственный университет, затем Государственный педагогический университет им. Иона Крянгэ (после объединения)
+        when: 2021 – 2025
+        note: "Дипломная работа: MedScopeX — приложение для медицинских консультаций с машинным обучением · оценка 10 из 10"
+      - degree: Администрирование баз данных · Ассистент по базам данных
+        school: CEITI, Кишинёв
+        when: 2017 – 2021
+        note: Практика в Moldtelecom, оценка 10
+    projects:
+      Cattport: Docker-сервисы и ссылки прямо в меню Synology DSM
+      Perestroika: docker-compose.yml для каждого контейнера в Synology Container Manager
+      CattSEO: Мультиязычное SEO для WordPress с переводом на сервере
+      Cattdeck: Synology NAS в телефоне, без аккаунта и без слежки
+      Cătălin TV: Личный сайт, который включается как телевизор
+    tools: { "Data & cloud": Данные и облако, "Documents & e-invoicing": Документы и электронные счета, Code: Код, "Infrastructure & networks": Инфраструктура и сети, AI: ИИ, "Design & media": Дизайн и медиа }
+    languages: Румынский (родной) · Английский · Русский · Испанский (базовый) · Немецкий (деловая и финансовая лексика)

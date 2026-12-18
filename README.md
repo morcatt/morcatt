@@ -1,6 +1,7 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Cătălin: I build systems that run themselves." width="100%"></picture></p>
 
 <p align="center"><a href="https://morcatt.github.io"><b>Website</b></a> · <a href="https://www.linkedin.com/in/morcatt/"><b>LinkedIn</b></a> · <a href="https://github.com/morcatt-labs"><b>Morcatt Labs</b></a> · <a href="mailto:catmoroshan@gmail.com"><b>Email</b></a></p>
+<p align="center">📄 <b>CV (PDF):</b> <a href="assets/cv-en.pdf">English</a> · <a href="assets/cv-ro.pdf">Română</a> · <a href="assets/cv-ru.pdf">Русский</a></p>
 
 IT generalist with 6+ years in production: ETL and e-invoicing data, full-stack web and mobile apps, Linux and Docker infrastructure, and security for the systems I run. Most of my work lives inside employers' and clients' systems, so only a part of it is on GitHub.
 
