@@ -50,17 +50,21 @@ experience:
     points:
       - "Cattport and Perestroika: open-source Synology packages, v1.0.0, with their own package source for Package Center."
       - "CattSEO, multilingual SEO for WordPress, and Cattdeck, a Synology app for iPhone and Android, with security lists updated every day."
-  - role: Technician and AI chatbot integration
+  - role: Technical Support Specialist
     org: Moldtelecom
     place: Chișinău
     when: 2020 – 2021
     points:
-      - "Brought NEO, the AI chatbot on the official Moldtelecom website, to life: website integration, dialogue flows and customer identification."
-      - "Customer callback technician, with internal training in connections and cabling."
+      - "Talked to customers directly and solved their technical problems remotely; internal training in connections and cabling."
+      - "Started NEO, the AI chatbot on the official Moldtelecom website, while on staff, and finished it as a separate project after I left: website integration, dialogue flows and customer identification."
   - role: Freelance web, design and apps
     when: 2017 – now
     points:
       - "WordPress sites, including one in German, a phone robot for a physiotherapy clinic, a smart dictionary that helps foreign students learn Romanian at the State University of Moldova, logos and print."
+  - role: PC and phone repair
+    when: until 2017
+    points:
+      - "Repaired PCs, phones and other devices for people around me; reinstalled Windows and set up software."
 
 education:
   - degree: Bachelor's in Applied Informatics
@@ -85,9 +89,9 @@ areas:
 # Selected work: problem, what I did, result.
 stories:
   - title: NEO, the AI assistant on the Moldtelecom website
-    when: 2020, during the pandemic
+    when: 2020 – 2021, during the pandemic
     problem: Customers kept asking the support team the same questions, at a time when everyone moved online.
-    did: I integrated an AI chatbot platform into the operator's website, built the dialogue flows and connected it to customer identification, so it could recognise who is writing and offer real answers and solutions.
+    did: I started it while working in Moldtelecom's technical support and finished it as a separate project after I left. I integrated an AI chatbot platform into the operator's website, built the dialogue flows and connected it to customer identification, so it could recognise who is writing and offer real answers and solutions.
     result: About 1,000 conversations in its first month, real customers and test runs together. It is still answering customers today, and it has never asked for a day off.
   - title: Document data at scale
     when: 2021 – now
@@ -133,7 +137,7 @@ projects:
 
 # The path, oldest first. Kinds: hardware, design, software, data, product.
 path:
-  - { label: Hardware & networks, note: "Repair and telecom field work", kind: hardware }
+  - { label: Hardware & networks, note: "PC repair and telecom support", kind: hardware }
   - { label: Design & web, note: "Print, brand, WordPress", kind: design }
   - { label: Databases & informatics, note: "8 years of study", kind: data }
   - { label: AI chatbot, note: "NEO at Moldtelecom", kind: software }
@@ -185,11 +189,11 @@ tv:
     - { name: CONTACT, title: "Let's talk", lines: ["Data, SysAdmin, SecOps or full-stack roles."] }
   tapes:
     - { label: "First money", title: "First money", text: "Cleaning yards and washing cars and fences for wealthy families." }
-    - { label: "PC repair", title: "PC repair", text: "Where IT started for me: fixing other people's computers." }
+    - { label: "PC repair", title: "PC and phone repair", text: "Where IT started for me: until 2017 I fixed PCs, phones and more for other people, and reinstalled Windows." }
     - { label: "Print + logos", title: "Print and logos", text: "Printing and logo design. I still care about how things look." }
     - { label: "First sites", title: "Sites and apps", text: "WordPress sites, then university apps." }
-    - { label: "Callback tech", title: "Callback technician", text: "Working with customers as a callback technician at Moldtelecom." }
-    - { label: "NEO chatbot", title: "NEO", text: "The AI chatbot on the Moldtelecom website: about 1,000 conversations in its first month." }
+    - { label: "Tech support", title: "Technical support", text: "Technical Support Specialist at Moldtelecom: talking to customers and fixing their problems remotely." }
+    - { label: "NEO chatbot", title: "NEO", text: "The AI chatbot on the Moldtelecom website. Started while on staff, finished after I left: about 1,000 conversations in its first month." }
     - { label: "8 years of study", title: "8 years of study", text: "College and university: database administration and applied informatics. Thesis graded 10 of 10." }
     - { label: "2,400+ templates", title: "2,400+ templates", text: "PDF-to-XML extraction templates for about 1,300 client companies." }
     - { label: "Smart dictionary", title: "Smart dictionary", text: "Helps foreign students learn Romanian at the State University of Moldova: meanings, stress marks and pronunciation." }
@@ -240,17 +244,21 @@ cv:
         points:
           - "Cattport și Perestroika: pachete open source pentru Synology, versiunea 1.0.0, cu sursă proprie de pachete în Package Center."
           - "CattSEO, SEO multilingv pentru WordPress, și Cattdeck, aplicație Synology pentru iPhone și Android, cu liste de securitate actualizate zilnic."
-      - role: Tehnician și integrarea unui chatbot AI
+      - role: Specialist suport tehnic
         org: Moldtelecom
         place: Chișinău
         when: 2020 – 2021
         points:
-          - "Am pus în funcțiune NEO, chatbotul AI de pe site-ul oficial Moldtelecom: integrarea în site, fluxurile de dialog și identificarea clienților."
-          - "Tehnician callback pentru clienți, cu instruire internă în conectări și cabluri."
+          - "Am vorbit direct cu clienții și le-am rezolvat problemele tehnice de la distanță; instruire internă în conectări și cabluri."
+          - "Am început NEO, chatbotul AI de pe site-ul oficial Moldtelecom, cât eram angajat și l-am terminat ca proiect separat după plecare: integrarea în site, fluxurile de dialog și identificarea clienților."
       - role: "Freelance: web, design și aplicații"
         when: 2017 – prezent
         points:
           - "Site-uri WordPress, inclusiv unul în germană, un robot telefonic pentru o clinică de kinetoterapie, un dicționar inteligent care îi ajută pe studenții străini să învețe limba română la Universitatea de Stat din Moldova, logo-uri și materiale de tipar."
+      - role: Reparații de calculatoare și telefoane
+        when: până în 2017
+        points:
+          - "Am reparat calculatoare, telefoane și alte dispozitive pentru oamenii din jur; am reinstalat Windows și am configurat programe."
     education:
       - degree: Licență în Informatică aplicată
         school: Universitatea de Stat din Tiraspol (UST), apoi Universitatea Pedagogică de Stat „Ion Creangă” (UPSC), după unificare
@@ -301,17 +309,21 @@ cv:
         points:
           - "Cattport и Perestroika: пакеты с открытым исходным кодом для Synology, версия 1.0.0, с собственным источником пакетов в Package Center."
           - "CattSEO — мультиязычное SEO для WordPress, и Cattdeck — приложение для Synology на iPhone и Android, с ежедневно обновляемыми списками безопасности."
-      - role: Техник и внедрение AI-чат-бота
+      - role: Специалист технической поддержки
         org: Moldtelecom
         place: Кишинёв
         when: 2020 – 2021
         points:
-          - "Запустил NEO — AI-чат-бот на официальном сайте Moldtelecom: интеграция с сайтом, сценарии диалогов и идентификация клиентов."
-          - "Техник по обратным звонкам клиентам, внутреннее обучение по подключениям и кабельным линиям."
+          - "Общался с клиентами напрямую и удалённо решал их технические проблемы; внутреннее обучение по подключениям и кабельным линиям."
+          - "Начал NEO — AI-чат-бот на официальном сайте Moldtelecom — ещё в штате и завершил его как отдельный проект после ухода: интеграция с сайтом, сценарии диалогов и идентификация клиентов."
       - role: "Фриланс: веб, дизайн и приложения"
         when: 2017 – н. в.
         points:
           - "Сайты на WordPress, в том числе на немецком языке, телефонный робот для клиники кинезитерапии, умный словарь, который помогает иностранным студентам изучать румынский язык в Государственном университете Молдовы, логотипы и полиграфия."
+      - role: Ремонт компьютеров и телефонов
+        when: до 2017
+        points:
+          - "Ремонтировал компьютеры, телефоны и другие устройства для людей вокруг; переустанавливал Windows и настраивал программы."
     education:
       - degree: Бакалавр прикладной информатики
         school: Тираспольский государственный университет, затем Государственный педагогический университет им. Иона Крянгэ (после объединения)

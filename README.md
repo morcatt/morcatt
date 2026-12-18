@@ -24,12 +24,15 @@ IT generalist with 6+ years in production: ETL and e-invoicing data, full-stack 
 - Cattport and Perestroika: open-source Synology packages, v1.0.0, with their own package source for Package Center.
 - CattSEO, multilingual SEO for WordPress, and Cattdeck, a Synology app for iPhone and Android, with security lists updated every day.
 
-**Technician and AI chatbot integration** · Moldtelecom · Chișinău · *2020 – 2021*
-- Brought NEO, the AI chatbot on the official Moldtelecom website, to life: website integration, dialogue flows and customer identification.
-- Customer callback technician, with internal training in connections and cabling.
+**Technical Support Specialist** · Moldtelecom · Chișinău · *2020 – 2021*
+- Talked to customers directly and solved their technical problems remotely; internal training in connections and cabling.
+- Started NEO, the AI chatbot on the official Moldtelecom website, while on staff, and finished it as a separate project after I left: website integration, dialogue flows and customer identification.
 
 **Freelance web, design and apps** · *2017 – now*
 - WordPress sites, including one in German, a phone robot for a physiotherapy clinic, a smart dictionary that helps foreign students learn Romanian at the State University of Moldova, logos and print.
+
+**PC and phone repair** · *until 2017*
+- Repaired PCs, phones and other devices for people around me; reinstalled Windows and set up software.
 
 ## Education
 
@@ -43,10 +46,10 @@ Internship at Moldtelecom, grade 10 of 10
 ## Selected work
 
 <details>
-<summary><b>NEO, the AI assistant on the Moldtelecom website</b> · <i>2020, during the pandemic</i></summary>
+<summary><b>NEO, the AI assistant on the Moldtelecom website</b> · <i>2020 – 2021, during the pandemic</i></summary>
 
 - **Problem:** Customers kept asking the support team the same questions, at a time when everyone moved online.
-- **What I did:** I integrated an AI chatbot platform into the operator's website, built the dialogue flows and connected it to customer identification, so it could recognise who is writing and offer real answers and solutions.
+- **What I did:** I started it while working in Moldtelecom's technical support and finished it as a separate project after I left. I integrated an AI chatbot platform into the operator's website, built the dialogue flows and connected it to customer identification, so it could recognise who is writing and offer real answers and solutions.
 - **Result:** About 1,000 conversations in its first month, real customers and test runs together. It is still answering customers today, and it has never asked for a day off.
 
 </details>
