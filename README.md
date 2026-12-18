@@ -2,18 +2,47 @@
 
 <p align="center"><a href="https://morcatt.github.io"><b>Website</b></a> · <a href="https://www.linkedin.com/in/morcatt/"><b>LinkedIn</b></a> · <a href="https://github.com/morcatt-labs"><b>Morcatt Labs</b></a> · <a href="mailto:catmoroshan@gmail.com"><b>Email</b></a></p>
 
-Companies are full of work people repeat by hand: reading documents, answering the same questions, moving data between systems. I build the systems that take that work over, and my own products on the side.
+IT generalist with 6+ years in production: ETL and e-invoicing data, full-stack web and mobile apps, Linux and Docker infrastructure, and security for the systems I run. Most of my work lives inside employers' and clients' systems, so only a part of it is on GitHub.
+
+**Open to:** Data / ETL engineering · Systems administration · SecOps · Full-stack development · remote or on site
 
 > **Now:** Bringing Cattdeck, a Synology app for iPhone and Android, to the stores.
 
-## What I build
+## What I can do
 
-<table><tr><td width="50%" valign="top"><h3>⚙️ Automation &amp; data</h3>500+ extraction templates that turn documents in many languages into structured data, validated against international standards.</td><td width="50%" valign="top"><h3>🤖 AI integrations</h3>An AI chatbot for a national telecom operator, from website integration and dialogue flows to identifying customers.</td></tr><tr><td width="50%" valign="top"><h3>🚀 Products &amp; apps</h3>Cattport and Perestroika, open-source Synology packages; CattSEO for multilingual WordPress; and Cattdeck, a Synology app for iPhone and Android.</td><td width="50%" valign="top"><h3>🛠️ Infrastructure</h3>Self-hosted services on my own server: Docker, single sign-on, secure remote access and backups.</td></tr></table>
+<table><tr><td width="50%" valign="top"><h3>⚙️ Data &amp; ETL</h3>2,400+ extraction templates for about 1,300 companies, validated against EN 16931, ZUGFeRD and XRechnung.</td><td width="50%" valign="top"><h3>🛠️ Systems administration</h3>My own server and home lab: Docker, reverse proxy, single sign-on, WireGuard, NAS, backups and Linux.</td></tr><tr><td width="50%" valign="top"><h3>🛡️ SecOps</h3>Daily security feeds for Cattdeck, hardened self-hosted services, secrets kept out of code and access by least privilege.</td><td width="50%" valign="top"><h3>🚀 Full-stack</h3>Web, WordPress and mobile apps from idea to release: Python and Flask, JavaScript, React, C# and Java.</td></tr></table>
+
+## Experience
+
+**ETL Developer** (official title Template Developer) · Unifiedpost (formerly Crossinx) · Chișinău · *2021 – now*
+- 2,400+ individual extraction templates for about 1,300 client companies: PDF invoices in German, Slavic languages, Chinese and more, turned into structured XML.
+- Validation against EN 16931, ZUGFeRD, XRechnung and Peppol rules with Schematron.
+- Moved templates from ABBYY to PDF Mapper; wrote working rules and documentation for the team.
+
+**Founder** · [Morcatt Labs](https://github.com/morcatt-labs) · *2026 – now*
+- Cattport and Perestroika: open-source Synology packages, v1.0.0, with their own package source for Package Center.
+- CattSEO, multilingual SEO for WordPress, and Cattdeck, a Synology app for iPhone and Android, with security lists updated every day.
+
+**Technician and AI chatbot integration** · Moldtelecom · Chișinău · *2020 – 2021*
+- Brought NEO, the AI chatbot on the official Moldtelecom website, to life: website integration, dialogue flows and customer identification.
+- Customer callback technician, with internal training in connections and cabling.
+
+**Freelance web, design and apps** · *2017 – now*
+- WordPress sites, including one in German, a phone robot for a physiotherapy clinic, a smart dictionary for students at the State University of Moldova, logos and print.
+
+## Education
+
+**Bachelor's in Applied Informatics** · Tiraspol State University (UST), then "Ion Creangă" State Pedagogical University (UPSC) after the merger · *2021 – 2025*  
+Thesis: MedScopeX, a medical consultation app with machine learning · grade 10 of 10
+
+**Database Administration · Database Assistant** · CEITI, Chișinău · *2017 – 2021*  
+Internship at Moldtelecom, grade 10 of 10
+
 
 ## Selected work
 
 <details>
-<summary><b>An AI assistant for a national telecom operator</b> · <i>During the pandemic</i></summary>
+<summary><b>NEO, the AI assistant on the Moldtelecom website</b> · <i>2020, during the pandemic</i></summary>
 
 - **Problem:** Customers kept asking the support team the same questions, at a time when everyone moved online.
 - **What I did:** I integrated an AI chatbot platform into the operator's website, built the dialogue flows and connected it to customer identification, so it could recognise who is writing and offer real answers and solutions.
@@ -22,11 +51,11 @@ Companies are full of work people repeat by hand: reading documents, answering t
 </details>
 
 <details>
-<summary><b>Document data at scale</b> · <i>5+ years, ongoing</i></summary>
+<summary><b>Document data at scale</b> · <i>2021 – now</i></summary>
 
 - **Problem:** International companies receive invoices and business documents in every layout and language, and their systems need clean, standard-compliant data.
 - **What I did:** I build extraction templates that read these documents and turn them into structured XML, then validate the result against EN 16931, ZUGFeRD and XRechnung rules with Schematron.
-- **Result:** More than 500 templates in German, Slavic languages, Chinese and more.
+- **Result:** More than 2,400 individual templates for about 1,300 client companies, in German, Slavic languages, Chinese and more.
 
 </details>
 
@@ -85,7 +114,7 @@ Every project sits on its stage and moves right as it grows.
 
 ## Let's talk
 
-Got a problem that looks too complicated, or too boring, to automate? Write to me. Boring is my favourite. I'm open to roles where I can shape product ideas, build applications and use AI on real problems, anywhere in the world.
+Got a problem that looks too complicated, or too boring, to automate? Write to me. Boring is my favourite. I'm open to roles in data and ETL, systems administration, SecOps or full-stack development, remote or on site, anywhere in the world.
 
 🗣️ Romanian · English · Russian · Basic Spanish · German for business and finance terms, learning the rest
 

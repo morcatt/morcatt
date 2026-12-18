@@ -12,10 +12,12 @@ person:
     - { text: "Hallo,", lang: DE }
     - { text: "Hola,", lang: ES }
     - { text: "hello, world", lang: "</>" }
-  role: Data · Automation · AI · Products · Moldova
+  role: ETL · SysAdmin · SecOps · Full-stack · Moldova
   plain: >-
-    Companies are full of work people repeat by hand: reading documents, answering the same questions,
-    moving data between systems. I build the systems that take that work over, and my own products on the side.
+    IT generalist with 6+ years in production: ETL and e-invoicing data, full-stack web and mobile apps,
+    Linux and Docker infrastructure, and security for the systems I run.
+    Most of my work lives inside employers' and clients' systems, so only a part of it is on GitHub.
+  open_to: Data / ETL engineering · Systems administration · SecOps · Full-stack development · remote or on site
   now: Bringing Cattdeck, a Synology app for iPhone and Android, to the stores.
   # The header types these one after another, one per area of work.
   terminal:
@@ -30,25 +32,68 @@ person:
     - { label: Morcatt Labs, url: "https://github.com/morcatt-labs" }
     - { label: Email, url: "mailto:catmoroshan@gmail.com" }
 
-# What I build: one line of proof for each area.
+# Work history, newest first. Each point is one result.
+experience:
+  - role: ETL Developer
+    note: official title Template Developer
+    org: Unifiedpost (formerly Crossinx)
+    place: Chișinău
+    when: 2021 – now
+    points:
+      - "2,400+ individual extraction templates for about 1,300 client companies: PDF invoices in German, Slavic languages, Chinese and more, turned into structured XML."
+      - "Validation against EN 16931, ZUGFeRD, XRechnung and Peppol rules with Schematron."
+      - "Moved templates from ABBYY to PDF Mapper; wrote working rules and documentation for the team."
+  - role: Founder
+    org: Morcatt Labs
+    url: https://github.com/morcatt-labs
+    when: 2026 – now
+    points:
+      - "Cattport and Perestroika: open-source Synology packages, v1.0.0, with their own package source for Package Center."
+      - "CattSEO, multilingual SEO for WordPress, and Cattdeck, a Synology app for iPhone and Android, with security lists updated every day."
+  - role: Technician and AI chatbot integration
+    org: Moldtelecom
+    place: Chișinău
+    when: 2020 – 2021
+    points:
+      - "Brought NEO, the AI chatbot on the official Moldtelecom website, to life: website integration, dialogue flows and customer identification."
+      - "Customer callback technician, with internal training in connections and cabling."
+  - role: Freelance web, design and apps
+    when: 2017 – now
+    points:
+      - "WordPress sites, including one in German, a phone robot for a physiotherapy clinic, a smart dictionary for students at the State University of Moldova, logos and print."
+
+education:
+  - degree: Bachelor's in Applied Informatics
+    school: Tiraspol State University (UST), then "Ion Creangă" State Pedagogical University (UPSC) after the merger
+    when: 2021 – 2025
+    note: "Thesis: MedScopeX, a medical consultation app with machine learning · grade 10 of 10"
+  - degree: Database Administration · Database Assistant
+    school: CEITI, Chișinău
+    when: 2017 – 2021
+    note: "Internship at Moldtelecom, grade 10 of 10"
+
+# Courses and certificates: { name, by, when }. The section appears once the list has entries.
+courses: []
+
+# What I can be hired for: one line of proof for each role.
 areas:
-  - { icon: "⚙️", title: Automation & data, text: "500+ extraction templates that turn documents in many languages into structured data, validated against international standards." }
-  - { icon: "🤖", title: AI integrations, text: "An AI chatbot for a national telecom operator, from website integration and dialogue flows to identifying customers." }
-  - { icon: "🚀", title: Products & apps, text: "Cattport and Perestroika, open-source Synology packages; CattSEO for multilingual WordPress; and Cattdeck, a Synology app for iPhone and Android." }
-  - { icon: "🛠️", title: Infrastructure, text: "Self-hosted services on my own server: Docker, single sign-on, secure remote access and backups." }
+  - { icon: "⚙️", title: Data & ETL, text: "2,400+ extraction templates for about 1,300 companies, validated against EN 16931, ZUGFeRD and XRechnung." }
+  - { icon: "🛠️", title: Systems administration, text: "My own server and home lab: Docker, reverse proxy, single sign-on, WireGuard, NAS, backups and Linux." }
+  - { icon: "🛡️", title: SecOps, text: "Daily security feeds for Cattdeck, hardened self-hosted services, secrets kept out of code and access by least privilege." }
+  - { icon: "🚀", title: Full-stack, text: "Web, WordPress and mobile apps from idea to release: Python and Flask, JavaScript, React, C# and Java." }
 
 # Selected work: problem, what I did, result.
 stories:
-  - title: An AI assistant for a national telecom operator
-    when: During the pandemic
+  - title: NEO, the AI assistant on the Moldtelecom website
+    when: 2020, during the pandemic
     problem: Customers kept asking the support team the same questions, at a time when everyone moved online.
     did: I integrated an AI chatbot platform into the operator's website, built the dialogue flows and connected it to customer identification, so it could recognise who is writing and offer real answers and solutions.
     result: About 1,000 conversations in its first month, real customers and test runs together. It is still answering customers today, and it has never asked for a day off.
   - title: Document data at scale
-    when: 5+ years, ongoing
+    when: 2021 – now
     problem: International companies receive invoices and business documents in every layout and language, and their systems need clean, standard-compliant data.
     did: I build extraction templates that read these documents and turn them into structured XML, then validate the result against EN 16931, ZUGFeRD and XRechnung rules with Schematron.
-    result: More than 500 templates in German, Slavic languages, Chinese and more.
+    result: More than 2,400 individual templates for about 1,300 client companies, in German, Slavic languages, Chinese and more.
   - title: A product from idea to release, alone
     when: 2026
     problem: Synology users run many Docker services and keep their ports and links in bookmarks or in their heads.
@@ -91,8 +136,8 @@ path:
   - { label: Hardware & networks, note: "Repair and telecom field work", kind: hardware }
   - { label: Design & web, note: "Print, brand, WordPress", kind: design }
   - { label: Databases & informatics, note: "8 years of study", kind: data }
-  - { label: AI chatbot, note: "National telecom operator", kind: software }
-  - { label: ETL developer, note: "500+ templates, 5+ years", kind: data }
+  - { label: AI chatbot, note: "NEO at Moldtelecom", kind: software }
+  - { label: ETL developer, note: "2,400+ templates, 5+ years", kind: data }
   - { label: Morcatt Labs, note: "My own products", kind: product }
 
 principles:
@@ -126,5 +171,5 @@ toolbox:
 
 closing: >-
   Got a problem that looks too complicated, or too boring, to automate? Write to me. Boring is my favourite.
-  I'm open to roles where I can shape product ideas, build applications and use AI on real problems,
-  anywhere in the world.
+  I'm open to roles in data and ETL, systems administration, SecOps or full-stack development,
+  remote or on site, anywhere in the world.

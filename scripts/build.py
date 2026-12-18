@@ -291,18 +291,39 @@ def readme():
     shown = [x for x in DATA["projects"] if not x.get("private") and not x.get("featured")]
     project_list = "\n".join(f"- **[{x['name']}]({x['url']})**: {x['line']} · *{x['stage']}*" for x in shown)
     fact_line = (" · ".join(facts)[:1].upper() + " · ".join(facts)[1:]) if facts else ""
+    def job(x):
+        org = f"[{x['org']}]({x['url']})" if x.get("url") and x.get("org") else x.get("org", "")
+        where = " · ".join(v for v in [org, x.get("place", "")] if v)
+        note = f" ({x['note']})" if x.get("note") else ""
+        head = f"**{x['role']}**{note}" + (f" · {where}" if where else "") + f" · *{x['when']}*"
+        return head + "\n" + "\n".join(f"- {pt}" for pt in x.get("points", []))
+    experience = "\n\n".join(job(x) for x in DATA.get("experience", []))
+    education = "\n\n".join(
+        f"**{x['degree']}** · {x['school']} · *{x['when']}*" + (f"  \n{x['note']}" if x.get("note") else "")
+        for x in DATA.get("education", []))
+    courses = "\n".join(f"- **{x['name']}**" + (f" · {x['by']}" if x.get("by") else "") + (f" · *{x['when']}*" if x.get("when") else "")
+                        for x in DATA.get("courses") or [])
+    open_to = f"\n\n**Open to:** {p['open_to']}" if p.get("open_to") else ""
+    cv = ""
+    if experience:
+        cv += f"## Experience\n\n{experience}\n\n"
+    if education:
+        cv += f"## Education\n\n{education}\n\n"
+    if courses:
+        cv += f"## Courses and certificates\n\n{courses}\n\n"
     return f"""<p align="center">{picture("header", f"{p['name']}: {p['headline']}")}</p>
 
 <p align="center">{links}</p>
 
-{p['plain']}
+{p['plain']}{open_to}
 
 > **Now:** {p['now']}
 
-## What I build
+## What I can do
 
 {areas}
 
+{cv}
 ## Selected work
 
 {stories}
