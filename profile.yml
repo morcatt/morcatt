@@ -61,6 +61,7 @@ experience:
   - role: Freelance web, design and apps
     when: 2017 – now
     points:
+      - "Smart homes on Home Assistant for two large houses."
       - "WordPress sites, including one in German, a phone robot for a physiotherapy clinic, a smart dictionary that helps foreign students learn Romanian at the State University of Moldova, logos and print."
   - role: PC and phone repair
     when: until 2017
@@ -167,7 +168,10 @@ toolbox:
     used: [C#, Java, JavaScript, HTML & CSS, React, Node.js, Flask]
   - area: Infrastructure & networks
     daily: [Docker]
-    used: [Linux, Git, Reverse proxy, OIDC / SSO, Cloudflare, WireGuard, LAN & Wi-Fi, IP camera systems]
+    used: [Linux, Git, Reverse proxy, OIDC / SSO, Cloudflare, WireGuard, LAN & Wi-Fi]
+  - area: IoT & smart home
+    daily: []
+    used: [Home Assistant, Zigbee, Arduino, Orange Pi, IP camera systems]
   - area: AI
     daily: [ChatGPT, Claude, Gemini, NotebookLM]
     used: [Ollama, LLM APIs, Chatbot platforms]
@@ -257,6 +261,7 @@ cv:
       - role: "Freelance: web, design și aplicații"
         when: 2017 – prezent
         points:
+          - "Case inteligente pe Home Assistant pentru două case mari."
           - "Site-uri WordPress, inclusiv unul în germană, un robot telefonic pentru o clinică de kinetoterapie, un dicționar inteligent care îi ajută pe studenții străini să învețe limba română la Universitatea de Stat din Moldova, logo-uri și materiale de tipar."
       - role: Reparații de calculatoare și telefoane
         when: până în 2017
@@ -279,7 +284,7 @@ cv:
       CattSEO: SEO multilingv pentru WordPress, tradus pe server
       Cattdeck: NAS-ul Synology pe telefon, fără cont și fără urmărire
       Cătălin TV: Un site personal pe care îl pornești ca pe un televizor
-    tools: { "Data & cloud": Date și cloud, "Documents & e-invoicing": Documente și facturare electronică, Code: Cod, "Infrastructure & networks": Infrastructură și rețele, AI: AI, "Design & media": Design și media }
+    tools: { "Data & cloud": Date și cloud, "Documents & e-invoicing": Documente și facturare electronică, Code: Cod, "Infrastructure & networks": Infrastructură și rețele, "IoT & smart home": IoT și casă inteligentă, AI: AI, "Design & media": Design și media }
     languages: Română (maternă) · Engleză · Rusă · Spaniolă (nivel de bază) · Germană (termeni de business și finanțe)
   ru:
     name: Кэтэлин Морошан
@@ -325,6 +330,7 @@ cv:
       - role: "Фриланс: веб, дизайн и приложения"
         when: 2017 – н. в.
         points:
+          - "Умный дом на Home Assistant для двух больших домов."
           - "Сайты на WordPress, в том числе на немецком языке, телефонный робот для клиники кинезитерапии, умный словарь, который помогает иностранным студентам изучать румынский язык в Государственном университете Молдовы, логотипы и полиграфия."
       - role: Ремонт компьютеров и телефонов
         when: до 2017
@@ -347,5 +353,5 @@ cv:
       CattSEO: Мультиязычное SEO для WordPress с переводом на сервере
       Cattdeck: Synology NAS в телефоне, без аккаунта и без слежки
       Cătălin TV: Личный сайт, который включается как телевизор
-    tools: { "Data & cloud": Данные и облако, "Documents & e-invoicing": Документы и электронные счета, Code: Код, "Infrastructure & networks": Инфраструктура и сети, AI: ИИ, "Design & media": Дизайн и медиа }
+    tools: { "Data & cloud": Данные и облако, "Documents & e-invoicing": Документы и электронные счета, Code: Код, "Infrastructure & networks": Инфраструктура и сети, "IoT & smart home": IoT и умный дом, AI: ИИ, "Design & media": Дизайн и медиа }
     languages: Румынский (родной) · Английский · Русский · Испанский (базовый) · Немецкий (деловая и финансовая лексика)

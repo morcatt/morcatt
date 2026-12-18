@@ -202,7 +202,8 @@ def toolbox(t):
         return int(len(name) * 7.3 + 26)
     def layout(area):
         chips, x, y = [], 0, 0
-        rest = [(f"+{len(area['used'])} more", False)] if area["used"] else []
+        # an area with nothing used every week shows its tools outlined, so the card is never empty
+        rest = ([(f"+{len(area['used'])} more", False)] if area["daily"] else [(n, False) for n in area["used"]]) if area["used"] else []
         for name, daily in [(n, True) for n in area["daily"]] + rest:
             w = chip_w(name)
             if x and x + w > card_w - 2 * pad:

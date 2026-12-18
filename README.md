@@ -30,6 +30,7 @@ IT generalist with 6+ years in production: ETL and e-invoicing data, full-stack 
 - Started NEO, the AI chatbot on the official Moldtelecom website, while on staff, and finished it as a separate project after I left: website integration, dialogue flows and customer identification.
 
 **Freelance web, design and apps** · *2017 – now*
+- Smart homes on Home Assistant for two large houses.
 - WordPress sites, including one in German, a phone robot for a physiotherapy clinic, a smart dictionary that helps foreign students learn Romanian at the State University of Moldova, logos and print.
 
 **PC and phone repair** · *until 2017*
@@ -95,14 +96,15 @@ Every project sits on its stage and moves right as it grows.
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg"><img src="assets/toolbox-light.svg" alt="Tools I use every week, by area" width="100%"></picture>
 
 <details>
-<summary><b>All 59 tools</b> (bold = every week)</summary>
+<summary><b>All 63 tools</b> (bold = every week)</summary>
 
 | Area | Tools |
 |---|---|
 | Data & cloud | **SQL** · **Python** · **Google Cloud** · **BigQuery** · **Cloud SQL** · PostgreSQL · MySQL · SQL Server · Oracle · pandas |
 | Documents & e-invoicing | **PDF** · **XML** · **ZUGFeRD** · **EN 16931** · **XRechnung** · **Schematron** · **Regex** · Factur-X · Peppol · CESOP · UBL · CII · XSD · EDIFACT · OCR · ABBYY · IBM Ascential DataStage |
 | Code | **Python** · **Bash** · C# · Java · JavaScript · HTML & CSS · React · Node.js · Flask |
-| Infrastructure & networks | **Docker** · Linux · Git · Reverse proxy · OIDC / SSO · Cloudflare · WireGuard · LAN & Wi-Fi · IP camera systems |
+| Infrastructure & networks | **Docker** · Linux · Git · Reverse proxy · OIDC / SSO · Cloudflare · WireGuard · LAN & Wi-Fi |
+| IoT & smart home | Home Assistant · Zigbee · Arduino · Orange Pi · IP camera systems |
 | AI | **ChatGPT** · **Claude** · **Gemini** · **NotebookLM** · Ollama · LLM APIs · Chatbot platforms |
 | Design & media | **Photoshop** · **Illustrator** · InDesign · Figma · Premiere Pro · After Effects · DaVinci Resolve |
 
