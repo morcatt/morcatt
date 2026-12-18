@@ -374,6 +374,24 @@ Every project sits on its stage and moves right as it grows.
 """
 
 
+# ---------- Cătălin TV: channels and tapes for morcatt.github.io ----------
+def tv():
+    data = DATA.get("tv") or {}
+    products = [x for x in DATA["projects"] if x.get("category") == "product" and not x.get("private")]
+    email = next((l["url"][7:] for l in DATA["person"]["links"] if l["url"].startswith("mailto:")), "")
+    channels = []
+    for ch in data.get("channels", []):
+        ch = dict(ch)
+        if ch["name"] == "PRODUCTS":
+            ch.setdefault("title", "Morcatt Labs")
+            ch["list"] = [f"{x['name']} · {x['stage']}" for x in products]
+            ch.setdefault("link", ["github.com/morcatt-labs", "https://github.com/morcatt-labs"])
+        if ch["name"] == "CONTACT" and email:
+            ch["lines"] = list(ch.get("lines", [])) + [email]
+        channels.append(ch)
+    return {"channels": channels, "tapes": data.get("tapes", [])}
+
+
 if __name__ == "__main__":
     ASSETS.mkdir(exist_ok=True)
     for theme, colors in THEMES.items():
@@ -382,4 +400,6 @@ if __name__ == "__main__":
         (ASSETS / f"path-{theme}.svg").write_text(path(colors), encoding="utf-8")
         (ASSETS / f"toolbox-{theme}.svg").write_text(toolbox(colors), encoding="utf-8")
     (ROOT / "README.md").write_text(readme(), encoding="utf-8")
+    if DATA.get("tv"):
+        (ROOT / "tv.json").write_text(json.dumps(tv(), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print("built README.md and", len(list(ASSETS.glob("*-*.svg"))), "images")

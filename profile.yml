@@ -60,7 +60,7 @@ experience:
   - role: Freelance web, design and apps
     when: 2017 – now
     points:
-      - "WordPress sites, including one in German, a phone robot for a physiotherapy clinic, a smart dictionary for students at the State University of Moldova, logos and print."
+      - "WordPress sites, including one in German, a phone robot for a physiotherapy clinic, a smart dictionary that helps foreign students learn Romanian at the State University of Moldova, logos and print."
 
 education:
   - degree: Bachelor's in Applied Informatics
@@ -173,3 +173,25 @@ closing: >-
   Got a problem that looks too complicated, or too boring, to automate? Write to me. Boring is my favourite.
   I'm open to roles in data and ETL, systems administration, SecOps or full-stack development,
   remote or on site, anywhere in the world.
+
+# Cătălin TV (morcatt.github.io) reads this from tv.json, which the build writes.
+# PRODUCTS and CONTACT are filled in by the build from projects and links, so they never fall behind.
+tv:
+  channels:
+    - { name: HELLO, title: "Cătălin", lines: ["ETL, SysAdmin, SecOps and full-stack, from Moldova.", "Founder of Morcatt Labs.", "Pick a tape, or change the channel."] }
+    - { name: WORK, title: "5+ years in document data", list: ["2,400+ PDF-to-XML templates", "About 1,300 client companies", "ZUGFeRD, XRechnung and Peppol", "Regex rules and Schematron"] }
+    - { name: PRODUCTS }
+    - { name: LIFE, title: "Off the clock", list: ["Zigbee home automation", "My own server, with Docker", "Surveillance camera installs"] }
+    - { name: CONTACT, title: "Let's talk", lines: ["Data, SysAdmin, SecOps or full-stack roles."] }
+  tapes:
+    - { label: "First money", title: "First money", text: "Cleaning yards and washing cars and fences for wealthy families." }
+    - { label: "PC repair", title: "PC repair", text: "Where IT started for me: fixing other people's computers." }
+    - { label: "Print + logos", title: "Print and logos", text: "Printing and logo design. I still care about how things look." }
+    - { label: "First sites", title: "Sites and apps", text: "WordPress sites, then university apps." }
+    - { label: "Callback tech", title: "Callback technician", text: "Working with customers as a callback technician at Moldtelecom." }
+    - { label: "NEO chatbot", title: "NEO", text: "The AI chatbot on the Moldtelecom website: about 1,000 conversations in its first month." }
+    - { label: "8 years of study", title: "8 years of study", text: "College and university: database administration and applied informatics. Thesis graded 10 of 10." }
+    - { label: "2,400+ templates", title: "2,400+ templates", text: "PDF-to-XML extraction templates for about 1,300 client companies." }
+    - { label: "Smart dictionary", title: "Smart dictionary", text: "Helps foreign students learn Romanian at the State University of Moldova: meanings, stress marks and pronunciation." }
+    - { label: "Cattport", title: "Cattport", text: "Version 1.0.0, live and open source, in every language DSM supports plus Romanian." }
+    - { label: "Blank", title: "Blank tape", text: "This one is still being recorded." }

@@ -1,0 +1,111 @@
+{
+ "channels": [
+  {
+   "name": "HELLO",
+   "title": "Cătălin",
+   "lines": [
+    "ETL, SysAdmin, SecOps and full-stack, from Moldova.",
+    "Founder of Morcatt Labs.",
+    "Pick a tape, or change the channel."
+   ]
+  },
+  {
+   "name": "WORK",
+   "title": "5+ years in document data",
+   "list": [
+    "2,400+ PDF-to-XML templates",
+    "About 1,300 client companies",
+    "ZUGFeRD, XRechnung and Peppol",
+    "Regex rules and Schematron"
+   ]
+  },
+  {
+   "name": "PRODUCTS",
+   "title": "Morcatt Labs",
+   "list": [
+    "Cattport · live",
+    "Perestroika · live",
+    "CattSEO · live",
+    "Cattdeck · beta"
+   ],
+   "link": [
+    "github.com/morcatt-labs",
+    "https://github.com/morcatt-labs"
+   ]
+  },
+  {
+   "name": "LIFE",
+   "title": "Off the clock",
+   "list": [
+    "Zigbee home automation",
+    "My own server, with Docker",
+    "Surveillance camera installs"
+   ]
+  },
+  {
+   "name": "CONTACT",
+   "title": "Let's talk",
+   "lines": [
+    "Data, SysAdmin, SecOps or full-stack roles.",
+    "catmoroshan@gmail.com"
+   ]
+  }
+ ],
+ "tapes": [
+  {
+   "label": "First money",
+   "title": "First money",
+   "text": "Cleaning yards and washing cars and fences for wealthy families."
+  },
+  {
+   "label": "PC repair",
+   "title": "PC repair",
+   "text": "Where IT started for me: fixing other people's computers."
+  },
+  {
+   "label": "Print + logos",
+   "title": "Print and logos",
+   "text": "Printing and logo design. I still care about how things look."
+  },
+  {
+   "label": "First sites",
+   "title": "Sites and apps",
+   "text": "WordPress sites, then university apps."
+  },
+  {
+   "label": "Callback tech",
+   "title": "Callback technician",
+   "text": "Working with customers as a callback technician at Moldtelecom."
+  },
+  {
+   "label": "NEO chatbot",
+   "title": "NEO",
+   "text": "The AI chatbot on the Moldtelecom website: about 1,000 conversations in its first month."
+  },
+  {
+   "label": "8 years of study",
+   "title": "8 years of study",
+   "text": "College and university: database administration and applied informatics. Thesis graded 10 of 10."
+  },
+  {
+   "label": "2,400+ templates",
+   "title": "2,400+ templates",
+   "text": "PDF-to-XML extraction templates for about 1,300 client companies."
+  },
+  {
+   "label": "Smart dictionary",
+   "title": "Smart dictionary",
+   "text": "Helps foreign students learn Romanian at the State University of Moldova: meanings, stress marks and pronunciation."
+  },
+  {
+   "label": "Cattport",
+   "title": "Cattport",
+   "text": "Version 1.0.0, live and open source, in every language DSM supports plus Romanian."
+  },
+  {
+   "label": "Blank",
+   "title": "Blank tape",
+   "text": "This one is still being recorded."
+  }
+ ]
+}

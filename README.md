@@ -28,7 +28,7 @@ IT generalist with 6+ years in production: ETL and e-invoicing data, full-stack 
 - Customer callback technician, with internal training in connections and cabling.
 
 **Freelance web, design and apps** · *2017 – now*
-- WordPress sites, including one in German, a phone robot for a physiotherapy clinic, a smart dictionary for students at the State University of Moldova, logos and print.
+- WordPress sites, including one in German, a phone robot for a physiotherapy clinic, a smart dictionary that helps foreign students learn Romanian at the State University of Moldova, logos and print.
 
 ## Education
 
