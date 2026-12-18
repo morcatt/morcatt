@@ -48,6 +48,7 @@ experience:
     url: https://github.com/morcatt-labs
     when: 2026 – now
     points:
+      - "Building my own products alone since 2023, from idea to release; Morcatt Labs since 2026."
       - "Cattport and Perestroika: open-source Synology packages, v1.0.0, with their own package source for Package Center."
       - "CattSEO, multilingual SEO for WordPress, and Cattdeck, a Synology app for iPhone and Android, with security lists updated every day."
   - role: Technical Support Specialist
@@ -77,7 +78,8 @@ education:
     note: "Internship at Moldtelecom, grade 10 of 10"
 
 # Courses and certificates: { name, by, when }. The section appears once the list has entries.
-courses: []
+courses:
+  - { name: "Online courses in Arduino and home automation" }
 
 # What I can be hired for: one line of proof for each role.
 areas:
@@ -209,14 +211,14 @@ cv:
     title: ETL Developer · SysAdmin · SecOps · Full-stack
     place: Chișinău, Moldova
     updated: Updated
-    labels: { summary: Profile, open_to: Open to, areas: What I can do, experience: Experience, education: Education, courses: Courses and certificates, projects: Projects, tools: Tools, languages: Languages }
+    labels: { summary: Profile, open_to: Open to, areas: What I can do, experience: Experience, education: Education, courses: Courses, projects: Projects, tools: Tools, languages: Languages }
     stages: { live: live, beta: beta, prototype: prototype, idea: idea }
     languages: Romanian (native) · English · Russian · Spanish (basic) · German (business and finance terms)
   ro:
     title: ETL Developer · SysAdmin · SecOps · Full-stack
     place: Chișinău, Moldova
     updated: Actualizat
-    labels: { summary: Profil, open_to: Caut, areas: Ce pot face, experience: Experiență, education: Educație, courses: Cursuri și certificate, projects: Proiecte, tools: Unelte, languages: Limbi }
+    labels: { summary: Profil, open_to: Caut, areas: Ce pot face, experience: Experiență, education: Educație, courses: Cursuri, projects: Proiecte, tools: Unelte, languages: Limbi }
     stages: { live: lansat, beta: beta, prototype: prototip, idea: idee }
     summary: >-
       Generalist IT cu peste 6 ani de experiență în producție: date ETL și facturare electronică, aplicații web și mobile full-stack,
@@ -242,6 +244,7 @@ cv:
         org: Morcatt Labs
         when: 2026 – prezent
         points:
+          - "Construiesc singur produse proprii din 2023, de la idee la lansare; Morcatt Labs din 2026."
           - "Cattport și Perestroika: pachete open source pentru Synology, versiunea 1.0.0, cu sursă proprie de pachete în Package Center."
           - "CattSEO, SEO multilingv pentru WordPress, și Cattdeck, aplicație Synology pentru iPhone și Android, cu liste de securitate actualizate zilnic."
       - role: Specialist suport tehnic
@@ -268,6 +271,8 @@ cv:
         school: CEITI, Chișinău
         when: 2017 – 2021
         note: Practica la Moldtelecom, nota 10
+    courses:
+      - { name: "Cursuri online de Arduino și automatizarea casei" }
     projects:
       Cattport: Serviciile Docker și linkurile, direct în meniul Synology DSM
       Perestroika: Un docker-compose.yml pentru fiecare container din Synology Container Manager
@@ -281,7 +286,7 @@ cv:
     title: ETL-разработчик · Системный администратор · SecOps · Full-stack
     place: Кишинёв, Молдова
     updated: Обновлено
-    labels: { summary: Профиль, open_to: Ищу, areas: Чем могу быть полезен, experience: Опыт работы, education: Образование, courses: Курсы и сертификаты, projects: Проекты, tools: Инструменты, languages: Языки }
+    labels: { summary: Профиль, open_to: Ищу, areas: Чем могу быть полезен, experience: Опыт работы, education: Образование, courses: Курсы, projects: Проекты, tools: Инструменты, languages: Языки }
     stages: { live: запущен, beta: бета, prototype: прототип, idea: идея }
     summary: >-
       IT-специалист широкого профиля, более 6 лет в продакшене: ETL и данные электронных счетов, full-stack веб- и мобильные приложения,
@@ -307,6 +312,7 @@ cv:
         org: Morcatt Labs
         when: 2026 – н. в.
         points:
+          - "Создаю собственные продукты в одиночку с 2023 года, от идеи до релиза; Morcatt Labs — с 2026 года."
           - "Cattport и Perestroika: пакеты с открытым исходным кодом для Synology, версия 1.0.0, с собственным источником пакетов в Package Center."
           - "CattSEO — мультиязычное SEO для WordPress, и Cattdeck — приложение для Synology на iPhone и Android, с ежедневно обновляемыми списками безопасности."
       - role: Специалист технической поддержки
@@ -333,6 +339,8 @@ cv:
         school: CEITI, Кишинёв
         when: 2017 – 2021
         note: Практика в Moldtelecom, оценка 10
+    courses:
+      - { name: "Онлайн-курсы по Arduino и автоматизации дома" }
     projects:
       Cattport: Docker-сервисы и ссылки прямо в меню Synology DSM
       Perestroika: docker-compose.yml для каждого контейнера в Synology Container Manager

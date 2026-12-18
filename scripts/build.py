@@ -312,7 +312,7 @@ def readme():
     if education:
         cv += f"## Education\n\n{education}\n\n"
     if courses:
-        cv += f"## Courses and certificates\n\n{courses}\n\n"
+        cv += f"## Courses\n\n{courses}\n\n"
     return f"""<p align="center">{picture("header", f"{p['name']}: {p['headline']}")}</p>
 
 <p align="center">{links}</p>
@@ -435,7 +435,7 @@ def cv_html(lang):
     areas = DATA["areas"] if en else t["areas"]
     experience = DATA.get("experience", []) if en else t["experience"]
     education = DATA.get("education", []) if en else t["education"]
-    courses = DATA.get("courses") or []
+    courses = (DATA.get("courses") or []) if en else (t.get("courses") or [])
     email = next((l["url"][7:] for l in p["links"] if l["url"].startswith("mailto:")), "")
     site = next((l["url"] for l in p["links"] if l["label"] == "Website"), "")
     linkedin = next((l["url"] for l in p["links"] if "linkedin" in l["url"]), "")

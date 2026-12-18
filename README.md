@@ -21,6 +21,7 @@ IT generalist with 6+ years in production: ETL and e-invoicing data, full-stack 
 - Template work in ABBYY and IBM Ascential DataStage; wrote working rules and documentation for the team.
 
 **Founder** · [Morcatt Labs](https://github.com/morcatt-labs) · *2026 – now*
+- Building my own products alone since 2023, from idea to release; Morcatt Labs since 2026.
 - Cattport and Perestroika: open-source Synology packages, v1.0.0, with their own package source for Package Center.
 - CattSEO, multilingual SEO for WordPress, and Cattdeck, a Synology app for iPhone and Android, with security lists updated every day.
 
@@ -41,6 +42,10 @@ Thesis: MedScopeX, a medical consultation app with machine learning · grade 10 
 
 **Database Administration · Database Assistant** · CEITI, Chișinău · *2017 – 2021*  
 Internship at Moldtelecom, grade 10 of 10
+
+## Courses
+
+- **Online courses in Arduino and home automation**
 
 
 ## Selected work
