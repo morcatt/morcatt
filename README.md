@@ -11,14 +11,14 @@ IT generalist with 6+ years in production: ETL and e-invoicing data, full-stack 
 
 ## What I can do
 
-<table><tr><td width="50%" valign="top"><h3>⚙️ Data &amp; ETL</h3>2,400+ extraction templates for about 1,300 companies, validated against EN 16931, ZUGFeRD and XRechnung.</td><td width="50%" valign="top"><h3>🛠️ Systems administration</h3>My own server and home lab: Docker, reverse proxy, single sign-on, WireGuard, NAS, backups and Linux.</td></tr><tr><td width="50%" valign="top"><h3>🛡️ SecOps</h3>Daily security feeds for Cattdeck, hardened self-hosted services, secrets kept out of code and access by least privilege.</td><td width="50%" valign="top"><h3>🚀 Full-stack</h3>Web, WordPress and mobile apps from idea to release: Python and Flask, JavaScript, React, C# and Java.</td></tr></table>
+<table><tr><td width="50%" valign="top"><h3>⚙️ Data &amp; ETL</h3>2,400+ extraction templates for about 1,300 companies. EN 16931, ZUGFeRD and XRechnung every day; CESOP, Peppol and many more in projects.</td><td width="50%" valign="top"><h3>🛠️ Systems administration</h3>My own server and home lab: Docker, reverse proxy, single sign-on, WireGuard, NAS, backups and Linux.</td></tr><tr><td width="50%" valign="top"><h3>🛡️ SecOps</h3>Daily security feeds for Cattdeck, hardened self-hosted services, secrets kept out of code and access by least privilege.</td><td width="50%" valign="top"><h3>🚀 Full-stack</h3>Web, WordPress and mobile apps from idea to release: Python and Flask, JavaScript, React, C# and Java.</td></tr></table>
 
 ## Experience
 
 **ETL Developer** (official title Template Developer) · Unifiedpost (formerly Crossinx) · Chișinău · *2021 – now*
 - 2,400+ individual extraction templates for about 1,300 client companies: PDF invoices in German, Slavic languages, Chinese and more, turned into structured XML.
-- Validation against EN 16931, ZUGFeRD, XRechnung and Peppol rules with Schematron.
-- Moved templates from ABBYY to PDF Mapper; wrote working rules and documentation for the team.
+- Daily validation against EN 16931, ZUGFeRD and XRechnung with Schematron, plus projects such as CESOP, Peppol and many other e-invoicing and tax-reporting standards.
+- Template work in ABBYY and IBM Ascential DataStage; wrote working rules and documentation for the team.
 
 **Founder** · [Morcatt Labs](https://github.com/morcatt-labs) · *2026 – now*
 - Cattport and Perestroika: open-source Synology packages, v1.0.0, with their own package source for Package Center.
@@ -55,7 +55,7 @@ Internship at Moldtelecom, grade 10 of 10
 <summary><b>Document data at scale</b> · <i>2021 – now</i></summary>
 
 - **Problem:** International companies receive invoices and business documents in every layout and language, and their systems need clean, standard-compliant data.
-- **What I did:** I build extraction templates that read these documents and turn them into structured XML, then validate the result against EN 16931, ZUGFeRD and XRechnung rules with Schematron.
+- **What I did:** I build extraction templates that read these documents and turn them into structured XML, then validate the result with Schematron: EN 16931, ZUGFeRD and XRechnung every day, and projects such as CESOP and Peppol.
 - **Result:** More than 2,400 individual templates for about 1,300 client companies, in German, Slavic languages, Chinese and more.
 
 </details>
@@ -87,12 +87,12 @@ Every project sits on its stage and moves right as it grows.
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg"><img src="assets/toolbox-light.svg" alt="Tools I use every week, by area" width="100%"></picture>
 
 <details>
-<summary><b>All 57 tools</b> (bold = every week)</summary>
+<summary><b>All 59 tools</b> (bold = every week)</summary>
 
 | Area | Tools |
 |---|---|
 | Data & cloud | **SQL** · **Python** · **Google Cloud** · **BigQuery** · **Cloud SQL** · PostgreSQL · MySQL · SQL Server · Oracle · pandas |
-| Documents & e-invoicing | **PDF** · **XML** · **ZUGFeRD** · **EN 16931** · **XRechnung** · **Schematron** · **Regex** · Factur-X · Peppol · UBL · CII · XSD · EDIFACT · OCR · DataStage TX-style mapping |
+| Documents & e-invoicing | **PDF** · **XML** · **ZUGFeRD** · **EN 16931** · **XRechnung** · **Schematron** · **Regex** · Factur-X · Peppol · CESOP · UBL · CII · XSD · EDIFACT · OCR · ABBYY · IBM Ascential DataStage |
 | Code | **Python** · **Bash** · C# · Java · JavaScript · HTML & CSS · React · Node.js · Flask |
 | Infrastructure & networks | **Docker** · Linux · Git · Reverse proxy · OIDC / SSO · Cloudflare · WireGuard · LAN & Wi-Fi · IP camera systems |
 | AI | **ChatGPT** · **Claude** · **Gemini** · **NotebookLM** · Ollama · LLM APIs · Chatbot platforms |

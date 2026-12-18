@@ -41,8 +41,8 @@ experience:
     when: 2021 – now
     points:
       - "2,400+ individual extraction templates for about 1,300 client companies: PDF invoices in German, Slavic languages, Chinese and more, turned into structured XML."
-      - "Validation against EN 16931, ZUGFeRD, XRechnung and Peppol rules with Schematron."
-      - "Moved templates from ABBYY to PDF Mapper; wrote working rules and documentation for the team."
+      - "Daily validation against EN 16931, ZUGFeRD and XRechnung with Schematron, plus projects such as CESOP, Peppol and many other e-invoicing and tax-reporting standards."
+      - "Template work in ABBYY and IBM Ascential DataStage; wrote working rules and documentation for the team."
   - role: Founder
     org: Morcatt Labs
     url: https://github.com/morcatt-labs
@@ -77,7 +77,7 @@ courses: []
 
 # What I can be hired for: one line of proof for each role.
 areas:
-  - { icon: "⚙️", title: Data & ETL, text: "2,400+ extraction templates for about 1,300 companies, validated against EN 16931, ZUGFeRD and XRechnung." }
+  - { icon: "⚙️", title: Data & ETL, text: "2,400+ extraction templates for about 1,300 companies. EN 16931, ZUGFeRD and XRechnung every day; CESOP, Peppol and many more in projects." }
   - { icon: "🛠️", title: Systems administration, text: "My own server and home lab: Docker, reverse proxy, single sign-on, WireGuard, NAS, backups and Linux." }
   - { icon: "🛡️", title: SecOps, text: "Daily security feeds for Cattdeck, hardened self-hosted services, secrets kept out of code and access by least privilege." }
   - { icon: "🚀", title: Full-stack, text: "Web, WordPress and mobile apps from idea to release: Python and Flask, JavaScript, React, C# and Java." }
@@ -92,7 +92,7 @@ stories:
   - title: Document data at scale
     when: 2021 – now
     problem: International companies receive invoices and business documents in every layout and language, and their systems need clean, standard-compliant data.
-    did: I build extraction templates that read these documents and turn them into structured XML, then validate the result against EN 16931, ZUGFeRD and XRechnung rules with Schematron.
+    did: "I build extraction templates that read these documents and turn them into structured XML, then validate the result with Schematron: EN 16931, ZUGFeRD and XRechnung every day, and projects such as CESOP and Peppol."
     result: More than 2,400 individual templates for about 1,300 client companies, in German, Slavic languages, Chinese and more.
   - title: A product from idea to release, alone
     when: 2026
@@ -155,7 +155,7 @@ toolbox:
     used: [PostgreSQL, MySQL, SQL Server, Oracle, pandas]
   - area: Documents & e-invoicing
     daily: [PDF, XML, ZUGFeRD, EN 16931, XRechnung, Schematron, Regex]
-    used: [Factur-X, Peppol, UBL, CII, XSD, EDIFACT, OCR, DataStage TX-style mapping]
+    used: [Factur-X, Peppol, CESOP, UBL, CII, XSD, EDIFACT, OCR, ABBYY, IBM Ascential DataStage]
   - area: Code
     daily: [Python, Bash]
     used: [C#, Java, JavaScript, HTML & CSS, React, Node.js, Flask]
@@ -179,7 +179,7 @@ closing: >-
 tv:
   channels:
     - { name: HELLO, title: "Cătălin", lines: ["ETL, SysAdmin, SecOps and full-stack, from Moldova.", "Founder of Morcatt Labs.", "Pick a tape, or change the channel."] }
-    - { name: WORK, title: "5+ years in document data", list: ["2,400+ PDF-to-XML templates", "About 1,300 client companies", "ZUGFeRD, XRechnung and Peppol", "Regex rules and Schematron"] }
+    - { name: WORK, title: "5+ years in document data", list: ["2,400+ PDF-to-XML templates", "About 1,300 client companies", "ZUGFeRD, XRechnung, Peppol, CESOP", "Regex rules and Schematron"] }
     - { name: PRODUCTS }
     - { name: LIFE, title: "Off the clock", list: ["Zigbee home automation", "My own server, with Docker", "Surveillance camera installs"] }
     - { name: CONTACT, title: "Let's talk", lines: ["Data, SysAdmin, SecOps or full-stack roles."] }
@@ -220,7 +220,7 @@ cv:
       Cea mai mare parte a muncii mele stă în sistemele angajatorilor și ale clienților, așa că doar o parte se vede pe GitHub.
     open_to: Inginerie de date / ETL · Administrare de sisteme · SecOps · Dezvoltare full-stack · remote sau la birou
     areas:
-      - { title: Date și ETL, text: "Peste 2.400 de șabloane de extragere pentru aproximativ 1.300 de companii, validate după EN 16931, ZUGFeRD și XRechnung." }
+      - { title: Date și ETL, text: "Peste 2.400 de șabloane de extragere pentru aproximativ 1.300 de companii. Zilnic EN 16931, ZUGFeRD și XRechnung; în proiecte CESOP, Peppol și multe altele." }
       - { title: Administrare de sisteme, text: "Serverul și laboratorul meu de acasă: Docker, reverse proxy, autentificare unică (SSO), WireGuard, NAS, copii de siguranță și Linux." }
       - { title: SecOps, text: "Liste de securitate actualizate zilnic pentru Cattdeck, servicii self-hosted securizate, secrete ținute în afara codului și acces după principiul privilegiului minim." }
       - { title: Full-stack, text: "Aplicații web, WordPress și mobile, de la idee la lansare: Python și Flask, JavaScript, React, C# și Java." }
@@ -232,8 +232,8 @@ cv:
         when: 2021 – prezent
         points:
           - "Peste 2.400 de șabloane individuale de extragere pentru aproximativ 1.300 de companii-client: facturi PDF în germană, limbi slave, chineză și altele, transformate în XML structurat."
-          - "Validare după regulile EN 16931, ZUGFeRD, XRechnung și Peppol, cu Schematron."
-          - "Am mutat șabloanele din ABBYY în PDF Mapper; am scris reguli de lucru și documentație pentru echipă."
+          - "Validare zilnică după EN 16931, ZUGFeRD și XRechnung, cu Schematron, plus proiecte precum CESOP, Peppol și multe alte standarde de facturare electronică și raportare fiscală."
+          - "Șabloane în ABBYY și IBM Ascential DataStage; am scris reguli de lucru și documentație pentru echipă."
       - role: Fondator
         org: Morcatt Labs
         when: 2026 – prezent
@@ -281,7 +281,7 @@ cv:
       Большая часть моей работы находится в системах работодателей и клиентов, поэтому на GitHub видна лишь её часть.
     open_to: Инженерия данных / ETL · Системное администрирование · SecOps · Full-stack разработка · удалённо или в офисе
     areas:
-      - { title: Данные и ETL, text: "Более 2 400 шаблонов извлечения данных примерно для 1 300 компаний, с проверкой по EN 16931, ZUGFeRD и XRechnung." }
+      - { title: Данные и ETL, text: "Более 2 400 шаблонов извлечения данных примерно для 1 300 компаний. Ежедневно EN 16931, ZUGFeRD и XRechnung; в проектах — CESOP, Peppol и многие другие." }
       - { title: Системное администрирование, text: "Собственный сервер и домашняя лаборатория: Docker, reverse proxy, единый вход (SSO), WireGuard, NAS, резервные копии и Linux." }
       - { title: SecOps, text: "Ежедневно обновляемые списки безопасности для Cattdeck, защищённые self-hosted сервисы, секреты вне кода и доступ по принципу минимальных привилегий." }
       - { title: Full-stack, text: "Веб-сайты, WordPress и мобильные приложения от идеи до релиза: Python и Flask, JavaScript, React, C# и Java." }
@@ -293,8 +293,8 @@ cv:
         when: 2021 – н. в.
         points:
           - "Более 2 400 индивидуальных шаблонов извлечения данных примерно для 1 300 компаний-клиентов: PDF-счета на немецком, славянских языках, китайском и других превращаются в структурированный XML."
-          - "Проверка по правилам EN 16931, ZUGFeRD, XRechnung и Peppol с помощью Schematron."
-          - "Перенёс шаблоны из ABBYY в PDF Mapper; написал рабочие правила и документацию для команды."
+          - "Ежедневная проверка по EN 16931, ZUGFeRD и XRechnung с помощью Schematron, а также проекты CESOP, Peppol и многие другие стандарты электронных счетов и налоговой отчётности."
+          - "Работа с шаблонами в ABBYY и IBM Ascential DataStage; написал рабочие правила и документацию для команды."
       - role: Основатель
         org: Morcatt Labs
         when: 2026 – н. в.
