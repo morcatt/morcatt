@@ -40,7 +40,7 @@ experience:
     place: Chișinău
     when: 2021 – now
     points:
-      - "2,400+ individual extraction templates for about 1,300 client companies: PDF invoices in German, Slavic languages, Chinese and more, turned into structured XML."
+      - "2,400+ individual extraction templates for about 1,300 client companies: PDF invoices in German, English, Slavic languages, Chinese and more, turned into structured XML."
       - "Daily validation against EN 16931, ZUGFeRD and XRechnung with Schematron, plus projects such as CESOP, Peppol and many other e-invoicing and tax-reporting standards."
       - "Template work in ABBYY and IBM Ascential DataStage; wrote working rules and documentation for the team."
   - role: Founder
@@ -97,10 +97,10 @@ stories:
     when: 2021 – now
     problem: International companies receive invoices and business documents in every layout and language, and their systems need clean, standard-compliant data.
     did: "I build extraction templates that read these documents and turn them into structured XML, then validate the result with Schematron: EN 16931, ZUGFeRD and XRechnung every day, and projects such as CESOP and Peppol."
-    result: More than 2,400 individual templates for about 1,300 client companies, in German, Slavic languages, Chinese and more.
-  - title: A product from idea to release, alone
-    when: 2026
-    problem: Synology users run many Docker services and keep their ports and links in bookmarks or in their heads.
+    result: More than 2,400 individual templates for about 1,300 client companies, in German, English, Slavic languages, Chinese and more.
+  - title: Products from idea to release, alone
+    when: 2023 – now
+    problem: "Since 2023 I build my own products alone, from the idea to the release, and many of them never made it to a public page. The latest: Synology users run many Docker services and keep their ports and links in bookmarks or in their heads."
     did: I designed and built Cattport, which puts those services right into the DSM main menu, with packaging, translations and documentation.
     result: Version 1.0.0 released in December 2026, open source under GPLv3, and installable from the Morcatt Labs package source in Package Center.
 
@@ -235,7 +235,7 @@ cv:
         place: Chișinău
         when: 2021 – prezent
         points:
-          - "Peste 2.400 de șabloane individuale de extragere pentru aproximativ 1.300 de companii-client: facturi PDF în germană, limbi slave, chineză și altele, transformate în XML structurat."
+          - "Peste 2.400 de șabloane individuale de extragere pentru aproximativ 1.300 de companii-client: facturi PDF în germană, engleză, limbi slave, chineză și altele, transformate în XML structurat."
           - "Validare zilnică după EN 16931, ZUGFeRD și XRechnung, cu Schematron, plus proiecte precum CESOP, Peppol și multe alte standarde de facturare electronică și raportare fiscală."
           - "Șabloane în ABBYY și IBM Ascential DataStage; am scris reguli de lucru și documentație pentru echipă."
       - role: Fondator
@@ -300,7 +300,7 @@ cv:
         place: Кишинёв
         when: 2021 – н. в.
         points:
-          - "Более 2 400 индивидуальных шаблонов извлечения данных примерно для 1 300 компаний-клиентов: PDF-счета на немецком, славянских языках, китайском и других превращаются в структурированный XML."
+          - "Более 2 400 индивидуальных шаблонов извлечения данных примерно для 1 300 компаний-клиентов: PDF-счета на немецком, английском, славянских языках, китайском и других превращаются в структурированный XML."
           - "Ежедневная проверка по EN 16931, ZUGFeRD и XRechnung с помощью Schematron, а также проекты CESOP, Peppol и многие другие стандарты электронных счетов и налоговой отчётности."
           - "Работа с шаблонами в ABBYY и IBM Ascential DataStage; написал рабочие правила и документацию для команды."
       - role: Основатель

@@ -16,7 +16,7 @@ IT generalist with 6+ years in production: ETL and e-invoicing data, full-stack 
 ## Experience
 
 **ETL Developer** (official title Template Developer) · Unifiedpost (formerly Crossinx) · Chișinău · *2021 – now*
-- 2,400+ individual extraction templates for about 1,300 client companies: PDF invoices in German, Slavic languages, Chinese and more, turned into structured XML.
+- 2,400+ individual extraction templates for about 1,300 client companies: PDF invoices in German, English, Slavic languages, Chinese and more, turned into structured XML.
 - Daily validation against EN 16931, ZUGFeRD and XRechnung with Schematron, plus projects such as CESOP, Peppol and many other e-invoicing and tax-reporting standards.
 - Template work in ABBYY and IBM Ascential DataStage; wrote working rules and documentation for the team.
 
@@ -59,14 +59,14 @@ Internship at Moldtelecom, grade 10 of 10
 
 - **Problem:** International companies receive invoices and business documents in every layout and language, and their systems need clean, standard-compliant data.
 - **What I did:** I build extraction templates that read these documents and turn them into structured XML, then validate the result with Schematron: EN 16931, ZUGFeRD and XRechnung every day, and projects such as CESOP and Peppol.
-- **Result:** More than 2,400 individual templates for about 1,300 client companies, in German, Slavic languages, Chinese and more.
+- **Result:** More than 2,400 individual templates for about 1,300 client companies, in German, English, Slavic languages, Chinese and more.
 
 </details>
 
 <details>
-<summary><b>A product from idea to release, alone</b> · <i>2026</i></summary>
+<summary><b>Products from idea to release, alone</b> · <i>2023 – now</i></summary>
 
-- **Problem:** Synology users run many Docker services and keep their ports and links in bookmarks or in their heads.
+- **Problem:** Since 2023 I build my own products alone, from the idea to the release, and many of them never made it to a public page. The latest: Synology users run many Docker services and keep their ports and links in bookmarks or in their heads.
 - **What I did:** I designed and built Cattport, which puts those services right into the DSM main menu, with packaging, translations and documentation.
 - **Result:** Version 1.0.0 released in December 2026, open source under GPLv3, and installable from the Morcatt Labs package source in Package Center.
 
