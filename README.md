@@ -89,7 +89,7 @@ Every project sits on its stage and moves right as it grows.
 - **[Cattdeck](https://morcatt-labs.github.io/)**: Your Synology NAS from your phone, with no account and no tracking · *beta*
 - **[Cătălin TV](https://morcatt.github.io)**: A personal site you switch on like a TV · *live*
 
-**[Cattport](https://github.com/morcatt-labs/cattport)** · Docker services and links in the Synology DSM menu. Latest release **v1.0.0** · **114** downloads · GPL-3.0
+**[Cattport](https://github.com/morcatt-labs/cattport)** · Docker services and links in the Synology DSM menu. Latest release **v1.0.0** · **117** downloads · GPL-3.0
 
 ## Toolbox
 
