@@ -2,21 +2,19 @@
  "channels": [
   {
    "name": "HELLO",
-   "title": "Cătălin",
+   "title": "morcatt",
    "lines": [
-    "ETL, SysAdmin, SecOps and full-stack, from Moldova.",
-    "Founder of Morcatt Labs.",
+    "I build systems that run themselves.",
     "Pick a tape, or change the channel."
    ]
   },
   {
    "name": "WORK",
-   "title": "5+ years in document data",
+   "title": "What I build",
    "list": [
-    "2,400+ PDF-to-XML templates",
-    "About 1,300 client companies",
-    "ZUGFeRD, XRechnung, Peppol, CESOP",
-    "Regex rules and Schematron"
+    "Automation",
+    "Self-hosted tools",
+    "Web and mobile apps"
    ]
   },
   {
@@ -37,70 +35,38 @@
    "name": "LIFE",
    "title": "Off the clock",
    "list": [
-    "Zigbee home automation",
-    "My own server, with Docker",
-    "Surveillance camera installs"
+    "Home automation",
+    "Self-hosting"
    ]
   },
   {
    "name": "CONTACT",
-   "title": "Let's talk",
+   "title": "Off the air",
    "lines": [
-    "Data, SysAdmin, SecOps or full-stack roles.",
-    "catmoroshan@gmail.com"
+    "No contact details on this channel."
    ]
   }
  ],
  "tapes": [
   {
-   "label": "First money",
-   "title": "First money",
-   "text": "Cleaning yards and washing cars and fences for wealthy families."
-  },
-  {
-   "label": "PC repair",
-   "title": "PC and phone repair",
-   "text": "Where IT started for me: until 2017 I fixed PCs, phones and more for other people, and reinstalled Windows."
-  },
-  {
-   "label": "Print + logos",
-   "title": "Print and logos",
-   "text": "Printing and logo design. I still care about how things look."
-  },
-  {
-   "label": "First sites",
-   "title": "Sites and apps",
-   "text": "WordPress sites, then university apps."
-  },
-  {
-   "label": "Tech support",
-   "title": "Technical support",
-   "text": "Technical Support Specialist at Moldtelecom: talking to customers and fixing their problems remotely."
-  },
-  {
-   "label": "NEO chatbot",
-   "title": "NEO",
-   "text": "The AI chatbot on the Moldtelecom website. Started while on staff, finished after I left: about 1,000 conversations in its first month."
-  },
-  {
-   "label": "8 years of study",
-   "title": "8 years of study",
-   "text": "College and university: database administration and applied informatics. Thesis graded 10 of 10."
-  },
-  {
-   "label": "2,400+ templates",
-   "title": "2,400+ templates",
-   "text": "PDF-to-XML extraction templates for about 1,300 client companies."
-  },
-  {
-   "label": "Smart dictionary",
-   "title": "Smart dictionary",
-   "text": "Helps foreign students learn Romanian at the State University of Moldova: meanings, stress marks and pronunciation."
-  },
-  {
    "label": "Cattport",
    "title": "Cattport",
-   "text": "Version 1.0.0, live and open source, in every language DSM supports plus Romanian."
+   "text": "Docker services and links in the Synology DSM menu."
+  },
+  {
+   "label": "Perestroika",
+   "title": "Perestroika",
+   "text": "A docker-compose.yml for every container in Synology Container Manager."
+  },
+  {
+   "label": "CattSEO",
+   "title": "CattSEO",
+   "text": "Multilingual SEO for WordPress, translated on the server."
+  },
+  {
+   "label": "Cattdeck",
+   "title": "Cattdeck",
+   "text": "Your Synology NAS from your phone, with no account and no tracking."
   },
   {
    "label": "Blank",

@@ -3,8 +3,6 @@ name: Build profile
 on:
   push:
     paths: [profile.yml, scripts/build.py]
-  schedule:
-    - cron: "17 5 * * *"
   workflow_dispatch:
 
 permissions:
@@ -20,11 +18,9 @@ jobs:
           python-version: "3.12"
       - run: pip install pyyaml
       - run: python scripts/build.py
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit if anything changed
         run: |
-          git add README.md assets tv.json
+          git add README.md tv.json
           if git diff --cached --quiet; then exit 0; fi
-          git -c user.name="Morcatt Labs" -c user.email="119733840+morcatt@users.noreply.github.com" commit -m "Refresh profile"
+          git -c user.name="morcatt" -c user.email="119733840+morcatt@users.noreply.github.com" commit -m "Refresh profile"
           git push
