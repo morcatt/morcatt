@@ -14,8 +14,8 @@ person:
     - { text: "hello, world", lang: "</>" }
   role: ETL · SysAdmin · SecOps · Full-stack · Moldova
   plain: >-
-    IT generalist with 6+ years in production: ETL and e-invoicing data, full-stack web and mobile apps,
-    Linux and Docker infrastructure, and security for the systems I run.
+    9 years in software development, 6 of them focused on finance: ETL and e-invoicing data.
+    I also build full-stack web and mobile apps, run Linux and Docker infrastructure, and secure the systems I run.
     Most of my work lives inside employers' and clients' systems, so only a part of it is on GitHub.
   now: Bringing Cattdeck, a Synology app for iPhone and Android, to the stores.
   # The header types these one after another, one per area of work.
