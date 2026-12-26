@@ -3,8 +3,6 @@ name: Build profile
 on:
   push:
     paths: [profile.yml, scripts/build.py]
-  schedule:
-    - cron: "17 5 * * *"
   workflow_dispatch:
 
 permissions:
@@ -20,8 +18,6 @@ jobs:
           python-version: "3.12"
       - run: pip install pyyaml
       - run: python scripts/build.py
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit if anything changed
         run: |
           git add README.md assets tv.json
