@@ -65,7 +65,7 @@ projects:
 tv:
   channels:
     - { name: HELLO, title: "Cătălin", lines: ["ETL, SysAdmin, SecOps and full-stack, from Moldova.", "Founder of Morcatt Labs.", "Pick a tape, or change the channel."] }
-    - { name: WORK, title: "5+ years in document data", list: ["2,400+ PDF-to-XML templates", "About 1,300 client companies", "ZUGFeRD, XRechnung, Peppol, CESOP", "Regex rules and Schematron"] }
+    - { name: WORK, title: "9 years in dev, 6 in finance", list: ["2,400+ PDF-to-XML templates", "About 1,300 client companies", "ZUGFeRD, XRechnung, Peppol, CESOP", "Regex rules and Schematron"] }
     - { name: PRODUCTS }
     - { name: LIFE, title: "Off the clock", list: ["Zigbee home automation", "My own server, with Docker", "Surveillance camera installs"] }
     - { name: CONTACT, title: "Let's talk", lines: ["Data, SysAdmin, SecOps or full-stack roles."] }
