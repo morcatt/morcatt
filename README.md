@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://morcatt.github.io"><b>Website</b></a> · <a href="https://www.linkedin.com/in/morcatt/"><b>LinkedIn</b></a> · <a href="https://github.com/morcatt-labs"><b>Morcatt Labs</b></a> · <a href="mailto:catmoroshan@gmail.com"><b>Email</b></a></p>
 
-9 years in software development, 6 of them focused on finance: ETL and e-invoicing data. I also build full-stack web and mobile apps, run Linux and Docker infrastructure, and secure the systems I run. Most of my work lives inside employers' and clients' systems, so only a part of it is on GitHub.
+9 years in software development, 6 of them focused on finance: ETL and e-invoicing data. I also build full-stack web and mobile apps, set up smart homes on Home Assistant, run Linux and Docker infrastructure, and secure the systems I run. Most of my work lives inside employers' and clients' systems, so only a part of it is on GitHub.
 
 > **Now:** Bringing Cattdeck, a Synology app for iPhone and Android, to the stores.
 
