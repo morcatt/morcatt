@@ -127,7 +127,7 @@ def readme():
 """
 
 
-# ---------- Cătălin TV: channels and tapes for morcatt.github.io ----------
+# ---------- Morcatt TV: channels and tapes for morcatt.github.io ----------
 def tv():
     data = DATA.get("tv") or {}
     products = [x for x in DATA["projects"] if x.get("category") == "product" and not x.get("private")]

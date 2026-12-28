@@ -2,7 +2,7 @@
 # Change a line or add a project, and the README, the header and tv.json rebuild themselves.
 
 person:
-  name: Cătălin
+  name: Morcatt
   headline: I build systems that run themselves.
   # The header greets in each language I speak; the last one is for developers who waited.
   greetings:
@@ -27,12 +27,11 @@ person:
     - { cmd: "git tag v1.0 && git push --tags", note: products }
   links:
     - { label: Website, url: "https://morcatt.github.io" }
-    - { label: LinkedIn, url: "https://www.linkedin.com/in/morcatt/" }
     - { label: Morcatt Labs, url: "https://github.com/morcatt-labs" }
-    - { label: Email, url: "mailto:catmoroshan@gmail.com" }
+    - { label: Email, url: "mailto:contact@morcatt.com" }
 
 # The README lists every project and marks the ones that are not live yet.
-# Cătălin TV lists the ones with category: product. private: true hides a project from both.
+# Morcatt TV lists the ones with category: product. private: true hides a project from both.
 projects:
   - name: Cattport
     stage: live
@@ -54,17 +53,17 @@ projects:
     category: product
     line: Your Synology NAS from your phone, with no account and no tracking
     url: https://morcatt-labs.github.io/
-  - name: Cătălin TV
+  - name: Morcatt TV
     stage: live
     category: experiment
     line: A personal site you switch on like a TV
     url: https://morcatt.github.io
 
-# Cătălin TV (morcatt.github.io) reads this from tv.json, which the build writes.
+# Morcatt TV (morcatt.github.io) reads this from tv.json, which the build writes.
 # PRODUCTS and CONTACT are filled in by the build from projects and links, so they never fall behind.
 tv:
   channels:
-    - { name: HELLO, title: "Cătălin", lines: ["ETL, SysAdmin, SecOps and full-stack, from Moldova.", "Founder of Morcatt Labs.", "Pick a tape, or change the channel."] }
+    - { name: HELLO, title: "Morcatt", lines: ["ETL, SysAdmin, SecOps and full-stack, from Moldova.", "Founder of Morcatt Labs.", "Pick a tape, or change the channel."] }
     - { name: WORK, title: "9 years in dev, 6 in finance", list: ["2,400+ PDF-to-XML templates", "About 1,300 client companies", "ZUGFeRD, XRechnung, Peppol, CESOP", "Regex rules and Schematron"] }
     - { name: PRODUCTS }
     - { name: LIFE, title: "Off the clock", list: ["Zigbee home automation", "My own server, with Docker", "Surveillance camera installs"] }
